@@ -1,8 +1,7 @@
 ---
-title: "Joshua 20 ASV | Read the Bible Online"
+title: "Joshua 20"
 linkTitle: "20"
-description: >
-  Read Joshua 20 Online | And Jehovah spake unto Joshua, saying...
+description: "Joshua 20 (ASV): And Jehovah spake unto Joshua, saying..."
 weight: 20
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Joshua 19 ASV | Read the Bible Online"
+title: "Joshua 19"
 linkTitle: "19"
-description: >
-  Read Joshua 19 Online | And the second lot came out for Simeon, even for the tribe of the children of Simeon according to their families: and their inheritance was in the midst of the inheritance of the children of Judah...
+description: "Joshua 19 (ASV): And the second lot came out for Simeon, even for the tribe of the children of Simeon according to their families: and their inheritance was in the midst of the inheritance of the children of Judah..."
 weight: 19
 ---
 
