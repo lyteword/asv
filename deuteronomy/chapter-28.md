@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 28 ASV | Read the Bible Online"
+title: "Deuteronomy 28"
 linkTitle: "28"
-description: >
-  Read Deuteronomy 28 Online | And it shall come to pass, if thou shalt hearken diligently unto the voice of Jehovah thy God, to observe to do all his commandments which I command thee this day, that Jehovah thy God will set thee on high above all the nations of the earth...
+description: "Deuteronomy 28 (ASV): And it shall come to pass, if thou shalt hearken diligently unto the voice of Jehovah thy God, to observe to do all his commandments which I command thee this day, that Jehovah thy God will set thee on high above all the nations of the earth..."
 weight: 28
 ---
 

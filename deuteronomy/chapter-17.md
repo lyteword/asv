@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 17 ASV | Read the Bible Online"
+title: "Deuteronomy 17"
 linkTitle: "17"
-description: >
-  Read Deuteronomy 17 Online | Thou shalt not sacrifice unto Jehovah thy God an ox, or a sheep, wherein is a blemish, or anything evil; for that is an abomination unto Jehovah thy God...
+description: "Deuteronomy 17 (ASV): Thou shalt not sacrifice unto Jehovah thy God an ox, or a sheep, wherein is a blemish, or anything evil; for that is an abomination unto Jehovah thy God..."
 weight: 17
 ---
 

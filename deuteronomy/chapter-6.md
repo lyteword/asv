@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 6 ASV | Read the Bible Online"
+title: "Deuteronomy 6"
 linkTitle: "6"
-description: >
-  Read Deuteronomy 6 Online | Now this is the commandment, the statutes, and the ordinances, which Jehovah your God commanded to teach you, that ye might do them in the land whither ye go over to possess it...
+description: "Deuteronomy 6 (ASV): Now this is the commandment, the statutes, and the ordinances, which Jehovah your God commanded to teach you, that ye might do them in the land whither ye go over to possess it..."
 weight: 6
 ---
 

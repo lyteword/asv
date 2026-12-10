@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 18 ASV | Read the Bible Online"
+title: "Deuteronomy 18"
 linkTitle: "18"
-description: >
-  Read Deuteronomy 18 Online | The priests the Levites, even all the tribe of Levi, shall have no portion nor inheritance with Israel: they shall eat the offerings of Jehovah made by fire, and his inheritance...
+description: "Deuteronomy 18 (ASV): The priests the Levites, even all the tribe of Levi, shall have no portion nor inheritance with Israel: they shall eat the offerings of Jehovah made by fire, and his inheritance..."
 weight: 18
 ---
 
