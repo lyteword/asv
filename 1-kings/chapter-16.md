@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 16 ASV | Read the Bible Online"
+title: "1 Kings 16"
 linkTitle: "16"
-description: >
-  Read 1 Kings 16 Online | And the word of Jehovah came to Jehu the son of Hanani against Baasha, saying...
+description: "1 Kings 16 (ASV): And the word of Jehovah came to Jehu the son of Hanani against Baasha, saying..."
 weight: 16
 ---
 
