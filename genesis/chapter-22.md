@@ -1,8 +1,7 @@
 ---
-title: "Genesis 22 ASV | Read the Bible Online"
+title: "Genesis 22"
 linkTitle: "22"
-description: >
-  Read Genesis 22 Online | And it came to pass after these things, that God did prove Abraham, and said unto him, Abraham; and he said, Here am I...
+description: "Genesis 22 (ASV): And it came to pass after these things, that God did prove Abraham, and said unto him, Abraham; and he said, Here am I..."
 weight: 22
 ---
 

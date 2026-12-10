@@ -1,8 +1,7 @@
 ---
-title: "Psalm 40 ASV | Read the Bible Online"
+title: "Psalm 40"
 linkTitle: "40"
-description: >
-  Read Psalm 40 Online | For the Chief Musician. A Psalm of David. I waited patiently for Jehovah; And he inclined unto me, and heard my cry...
+description: "Psalm 40 (ASV): For the Chief Musician. A Psalm of David. I waited patiently for Jehovah; And he inclined unto me, and heard my cry..."
 weight: 40
 ---
 

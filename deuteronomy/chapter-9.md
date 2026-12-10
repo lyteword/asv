@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 9 ASV | Read the Bible Online"
+title: "Deuteronomy 9"
 linkTitle: "9"
-description: >
-  Read Deuteronomy 9 Online | Hear, O Israel: thou art to pass over the Jordan this day, to go in to dispossess nations greater and mightier than thyself, cities great and fortified up to heaven...
+description: "Deuteronomy 9 (ASV): Hear, O Israel: thou art to pass over the Jordan this day, to go in to dispossess nations greater and mightier than thyself, cities great and fortified up to heaven..."
 weight: 9
 ---
 

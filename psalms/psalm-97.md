@@ -1,8 +1,7 @@
 ---
-title: "Psalm 97 ASV | Read the Bible Online"
+title: "Psalm 97"
 linkTitle: "97"
-description: >
-  Read Psalm 97 Online | Jehovah reigneth; let the earth rejoice; Let the multitude of isles be glad...
+description: "Psalm 97 (ASV): Jehovah reigneth; let the earth rejoice; Let the multitude of isles be glad..."
 weight: 97
 ---
 

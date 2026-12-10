@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 10 ASV | Read the Bible Online"
+title: "Leviticus 10"
 linkTitle: "10"
-description: >
-  Read Leviticus 10 Online | And Nadab and Abihu, the sons of Aaron, took each of them his censer, and put fire therein, and laid incense thereon, and offered strange fire before Jehovah, which he had not commanded them...
+description: "Leviticus 10 (ASV): And Nadab and Abihu, the sons of Aaron, took each of them his censer, and put fire therein, and laid incense thereon, and offered strange fire before Jehovah, which he had not commanded them..."
 weight: 10
 ---
 

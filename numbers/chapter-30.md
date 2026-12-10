@@ -1,8 +1,7 @@
 ---
-title: "Numbers 30 ASV | Read the Bible Online"
+title: "Numbers 30"
 linkTitle: "30"
-description: >
-  Read Numbers 30 Online | And Moses spake unto the heads of the tribes of the children of Israel, saying, This is the thing which Jehovah hath commanded...
+description: "Numbers 30 (ASV): And Moses spake unto the heads of the tribes of the children of Israel, saying, This is the thing which Jehovah hath commanded..."
 weight: 30
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 23 ASV | Read the Bible Online"
+title: "Proverbs 23"
 linkTitle: "23"
-description: >
-  Read Proverbs 23 Online | When thou sittest to eat with a ruler, Consider diligently him that is before thee...
+description: "Proverbs 23 (ASV): When thou sittest to eat with a ruler, Consider diligently him that is before thee..."
 weight: 23
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 6 ASV | Read the Bible Online"
+title: "Ecclesiastes 6"
 linkTitle: "6"
-description: >
-  Read Ecclesiastes 6 Online | There is an evil which I have seen under the sun, and it is heavy upon men...
+description: "Ecclesiastes 6 (ASV): There is an evil which I have seen under the sun, and it is heavy upon men..."
 weight: 6
 ---
 

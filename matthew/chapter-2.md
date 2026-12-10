@@ -1,8 +1,7 @@
 ---
-title: "Matthew 2 ASV | Read the Bible Online"
+title: "Matthew 2"
 linkTitle: "2"
-description: >
-  Read Matthew 2 Online | Now when Jesus was born in Bethlehem of Judæa in the days of Herod the king, behold, Wise-men from the east came to Jerusalem, saying...
+description: "Matthew 2 (ASV): Now when Jesus was born in Bethlehem of Judæa in the days of Herod the king, behold, Wise-men from the east came to Jerusalem, saying..."
 weight: 2
 ---
 

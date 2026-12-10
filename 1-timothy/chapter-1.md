@@ -1,8 +1,7 @@
 ---
-title: "1 Timothy 1 ASV | Read the Bible Online"
+title: "1 Timothy 1"
 linkTitle: "1"
-description: >
-  Read 1 Timothy 1 Online | Paul, an apostle of Christ Jesus according to the commandment of God our Saviour, and Christ Jesus our hope...
+description: "1 Timothy 1 (ASV): Paul, an apostle of Christ Jesus according to the commandment of God our Saviour, and Christ Jesus our hope..."
 weight: 1
 ---
 

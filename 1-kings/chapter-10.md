@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 10 ASV | Read the Bible Online"
+title: "1 Kings 10"
 linkTitle: "10"
-description: >
-  Read 1 Kings 10 Online | And when the queen of Sheba heard of the fame of Solomon concerning the name of Jehovah, she came to prove him with hard questions...
+description: "1 Kings 10 (ASV): And when the queen of Sheba heard of the fame of Solomon concerning the name of Jehovah, she came to prove him with hard questions..."
 weight: 10
 ---
 

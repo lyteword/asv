@@ -1,8 +1,7 @@
 ---
-title: "Psalm 48 ASV | Read the Bible Online"
+title: "Psalm 48"
 linkTitle: "48"
-description: >
-  Read Psalm 48 Online | A Song; a Psalm of the sons of Korah. Great is Jehovah, and greatly to be praised, In the city of our God, in his holy mountain...
+description: "Psalm 48 (ASV): A Song; a Psalm of the sons of Korah. Great is Jehovah, and greatly to be praised, In the city of our God, in his holy mountain..."
 weight: 48
 ---
 

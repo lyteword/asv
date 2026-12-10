@@ -1,8 +1,7 @@
 ---
-title: "Psalm 115 ASV | Read the Bible Online"
+title: "Psalm 115"
 linkTitle: "115"
-description: >
-  Read Psalm 115 Online | Not unto us, O Jehovah, not unto us, But unto thy name give glory, For thy lovingkindness, and for thy truth’s sake...
+description: "Psalm 115 (ASV): Not unto us, O Jehovah, not unto us, But unto thy name give glory, For thy lovingkindness, and for thy truth’s sake..."
 weight: 115
 ---
 

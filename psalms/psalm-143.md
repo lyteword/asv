@@ -1,8 +1,7 @@
 ---
-title: "Psalm 143 ASV | Read the Bible Online"
+title: "Psalm 143"
 linkTitle: "143"
-description: >
-  Read Psalm 143 Online | A Psalm of David. Hear my prayer, O Jehovah; give ear to my supplications: In thy faithfulness answer me, and in thy righteousness...
+description: "Psalm 143 (ASV): A Psalm of David. Hear my prayer, O Jehovah; give ear to my supplications: In thy faithfulness answer me, and in thy righteousness..."
 weight: 143
 ---
 

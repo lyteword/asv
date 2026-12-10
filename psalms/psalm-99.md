@@ -1,8 +1,7 @@
 ---
-title: "Psalm 99 ASV | Read the Bible Online"
+title: "Psalm 99"
 linkTitle: "99"
-description: >
-  Read Psalm 99 Online | Jehovah reigneth; let the peoples tremble: He sitteth above the cherubim; let the earth be moved...
+description: "Psalm 99 (ASV): Jehovah reigneth; let the peoples tremble: He sitteth above the cherubim; let the earth be moved..."
 weight: 99
 ---
 

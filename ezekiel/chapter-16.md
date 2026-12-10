@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 16 ASV | Read the Bible Online"
+title: "Ezekiel 16"
 linkTitle: "16"
-description: >
-  Read Ezekiel 16 Online | Again the word of Jehovah came unto me, saying...
+description: "Ezekiel 16 (ASV): Again the word of Jehovah came unto me, saying..."
 weight: 16
 ---
 

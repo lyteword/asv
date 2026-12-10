@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 14 ASV | Read the Bible Online"
+title: "Deuteronomy 14"
 linkTitle: "14"
-description: >
-  Read Deuteronomy 14 Online | Ye are the children of Jehovah your God: ye shall not cut yourselves, nor make any baldness between your eyes for the dead...
+description: "Deuteronomy 14 (ASV): Ye are the children of Jehovah your God: ye shall not cut yourselves, nor make any baldness between your eyes for the dead..."
 weight: 14
 ---
 

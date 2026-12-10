@@ -1,8 +1,7 @@
 ---
-title: "Psalm 17 ASV | Read the Bible Online"
+title: "Psalm 17"
 linkTitle: "17"
-description: >
-  Read Psalm 17 Online | A Prayer of David. Hear the right, O Jehovah, attend unto my cry; Give ear unto my prayer, that goeth not out of feigned lips...
+description: "Psalm 17 (ASV): A Prayer of David. Hear the right, O Jehovah, attend unto my cry; Give ear unto my prayer, that goeth not out of feigned lips..."
 weight: 17
 ---
 

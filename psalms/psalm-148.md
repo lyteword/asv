@@ -1,8 +1,7 @@
 ---
-title: "Psalm 148 ASV | Read the Bible Online"
+title: "Psalm 148"
 linkTitle: "148"
-description: >
-  Read Psalm 148 Online | Praise ye Jehovah. Praise ye Jehovah from the heavens: Praise him in the heights...
+description: "Psalm 148 (ASV): Praise ye Jehovah. Praise ye Jehovah from the heavens: Praise him in the heights..."
 weight: 148
 ---
 

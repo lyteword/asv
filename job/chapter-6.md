@@ -1,8 +1,7 @@
 ---
-title: "Job 6 ASV | Read the Bible Online"
+title: "Job 6"
 linkTitle: "6"
-description: >
-  Read Job 6 Online | Then Job answered and said...
+description: "Job 6 (ASV): Then Job answered and said..."
 weight: 6
 ---
 

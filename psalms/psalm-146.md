@@ -1,8 +1,7 @@
 ---
-title: "Psalm 146 ASV | Read the Bible Online"
+title: "Psalm 146"
 linkTitle: "146"
-description: >
-  Read Psalm 146 Online | Praise ye Jehovah. Praise Jehovah, O my soul...
+description: "Psalm 146 (ASV): Praise ye Jehovah. Praise Jehovah, O my soul..."
 weight: 146
 ---
 

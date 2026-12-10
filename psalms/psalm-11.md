@@ -1,8 +1,7 @@
 ---
-title: "Psalm 11 ASV | Read the Bible Online"
+title: "Psalm 11"
 linkTitle: "11"
-description: >
-  Read Psalm 11 Online | For the Chief Musician. A Psalm of David. In Jehovah do I take refuge: How say ye to my soul, Flee as a bird to your mountain...
+description: "Psalm 11 (ASV): For the Chief Musician. A Psalm of David. In Jehovah do I take refuge: How say ye to my soul, Flee as a bird to your mountain..."
 weight: 11
 ---
 

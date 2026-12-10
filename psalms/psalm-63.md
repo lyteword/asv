@@ -1,8 +1,7 @@
 ---
-title: "Psalm 63 ASV | Read the Bible Online"
+title: "Psalm 63"
 linkTitle: "63"
-description: >
-  Read Psalm 63 Online | A Psalm of David, when he was in the wilderness of Judah. O God, thou art my God; earnestly will I seek thee: My soul thirsteth for thee, my flesh longeth for thee, In a dry and weary land, where no water is...
+description: "Psalm 63 (ASV): A Psalm of David, when he was in the wilderness of Judah. O God, thou art my God; earnestly will I seek thee: My soul thirsteth for thee, my flesh longeth for thee, In a dry and weary land, where no water is..."
 weight: 63
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 34 ASV | Read the Bible Online"
+title: "Jeremiah 34"
 linkTitle: "34"
-description: >
-  Read Jeremiah 34 Online | The word which came unto Jeremiah from Jehovah, when Nebuchadnezzar king of Babylon, and all his army, and all the kingdoms of the earth that were under his dominion, and all the peoples, were fighting against Jerusalem, and against all the cities thereof, saying...
+description: "Jeremiah 34 (ASV): The word which came unto Jeremiah from Jehovah, when Nebuchadnezzar king of Babylon, and all his army, and all the kingdoms of the earth that were under his dominion, and all the peoples, were fighting against Jerusalem, and against all the cities thereof, saying..."
 weight: 34
 ---
 

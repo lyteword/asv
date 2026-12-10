@@ -1,8 +1,7 @@
 ---
-title: "Daniel 10 ASV | Read the Bible Online"
+title: "Daniel 10"
 linkTitle: "10"
-description: >
-  Read Daniel 10 Online | In the third year of Cyrus king of Persia a thing was revealed unto Daniel, whose name was called Belteshazzar; and the thing was true, even a great warfare: and he understood the thing, and had understanding of the vision...
+description: "Daniel 10 (ASV): In the third year of Cyrus king of Persia a thing was revealed unto Daniel, whose name was called Belteshazzar; and the thing was true, even a great warfare: and he understood the thing, and had understanding of the vision..."
 weight: 10
 ---
 

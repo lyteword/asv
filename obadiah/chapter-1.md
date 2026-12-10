@@ -1,8 +1,7 @@
 ---
-title: "Obadiah 1 ASV | Read the Bible Online"
+title: "Obadiah 1"
 linkTitle: "1"
-description: >
-  Read Obadiah 1 Online | The vision of Obadiah. Thus saith the Lord Jehovah concerning Edom: We have heard tidings from Jehovah, and an ambassador is sent among the nations, saying, Arise ye, and let us rise up against her in battle...
+description: "Obadiah 1 (ASV): The vision of Obadiah. Thus saith the Lord Jehovah concerning Edom: We have heard tidings from Jehovah, and an ambassador is sent among the nations, saying, Arise ye, and let us rise up against her in battle..."
 weight: 1
 ---
 

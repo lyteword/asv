@@ -1,8 +1,7 @@
 ---
-title: "Luke 3 ASV | Read the Bible Online"
+title: "Luke 3"
 linkTitle: "3"
-description: >
-  Read Luke 3 Online | Now in the fifteenth year of the reign of Tiberius Cæsar, Pontius Pilate being governor of Judæa, and Herod being tetrarch of Galilee, and his brother Philip tetrarch of the region of Ituræa and Trachonitis, and Lysanias tetrarch of Abilene...
+description: "Luke 3 (ASV): Now in the fifteenth year of the reign of Tiberius Cæsar, Pontius Pilate being governor of Judæa, and Herod being tetrarch of Galilee, and his brother Philip tetrarch of the region of Ituræa and Trachonitis, and Lysanias tetrarch of Abilene..."
 weight: 3
 ---
 

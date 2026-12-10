@@ -1,8 +1,7 @@
 ---
-title: "Psalm 117 ASV | Read the Bible Online"
+title: "Psalm 117"
 linkTitle: "117"
-description: >
-  Read Psalm 117 Online | O praise Jehovah, all ye nations; Laud him, all ye peoples...
+description: "Psalm 117 (ASV): O praise Jehovah, all ye nations; Laud him, all ye peoples..."
 weight: 117
 ---
 

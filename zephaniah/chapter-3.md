@@ -1,8 +1,7 @@
 ---
-title: "Zephaniah 3 ASV | Read the Bible Online"
+title: "Zephaniah 3"
 linkTitle: "3"
-description: >
-  Read Zephaniah 3 Online | Woe to her that is rebellious and polluted! to the oppressing city...
+description: "Zephaniah 3 (ASV): Woe to her that is rebellious and polluted! to the oppressing city..."
 weight: 3
 ---
 

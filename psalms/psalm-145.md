@@ -1,8 +1,7 @@
 ---
-title: "Psalm 145 ASV | Read the Bible Online"
+title: "Psalm 145"
 linkTitle: "145"
-description: >
-  Read Psalm 145 Online | A Psalm of praise; of David. I will extol thee, my God, O King; And I will bless thy name for ever and ever...
+description: "Psalm 145 (ASV): A Psalm of praise; of David. I will extol thee, my God, O King; And I will bless thy name for ever and ever..."
 weight: 145
 ---
 

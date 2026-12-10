@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 11 ASV | Read the Bible Online"
+title: "Deuteronomy 11"
 linkTitle: "11"
-description: >
-  Read Deuteronomy 11 Online | Therefore thou shalt love Jehovah thy God, and keep his charge, and his statutes, and his ordinances, and his commandments, alway...
+description: "Deuteronomy 11 (ASV): Therefore thou shalt love Jehovah thy God, and keep his charge, and his statutes, and his ordinances, and his commandments, alway..."
 weight: 11
 ---
 

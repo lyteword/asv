@@ -1,8 +1,7 @@
 ---
-title: "Malachi 1 ASV | Read the Bible Online"
+title: "Malachi 1"
 linkTitle: "1"
-description: >
-  Read Malachi 1 Online | The burden of the word of Jehovah to Israel by Malachi...
+description: "Malachi 1 (ASV): The burden of the word of Jehovah to Israel by Malachi..."
 weight: 1
 ---
 

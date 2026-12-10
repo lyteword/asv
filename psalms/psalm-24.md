@@ -1,8 +1,7 @@
 ---
-title: "Psalm 24 ASV | Read the Bible Online"
+title: "Psalm 24"
 linkTitle: "24"
-description: >
-  Read Psalm 24 Online | A Psalm of David. The earth is Jehovah’s, and the fulness thereof; The world, and they that dwell therein...
+description: "Psalm 24 (ASV): A Psalm of David. The earth is Jehovah’s, and the fulness thereof; The world, and they that dwell therein..."
 weight: 24
 ---
 

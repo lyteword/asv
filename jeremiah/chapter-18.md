@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 18 ASV | Read the Bible Online"
+title: "Jeremiah 18"
 linkTitle: "18"
-description: >
-  Read Jeremiah 18 Online | The word which came to Jeremiah from Jehovah, saying...
+description: "Jeremiah 18 (ASV): The word which came to Jeremiah from Jehovah, saying..."
 weight: 18
 ---
 

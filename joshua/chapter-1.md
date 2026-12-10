@@ -1,8 +1,7 @@
 ---
-title: "Joshua 1 ASV | Read the Bible Online"
+title: "Joshua 1"
 linkTitle: "1"
-description: >
-  Read Joshua 1 Online | Now it came to pass after the death of Moses the servant of Jehovah, that Jehovah spake unto Joshua the son of Nun, Moses’ minister, saying...
+description: "Joshua 1 (ASV): Now it came to pass after the death of Moses the servant of Jehovah, that Jehovah spake unto Joshua the son of Nun, Moses’ minister, saying..."
 weight: 1
 ---
 

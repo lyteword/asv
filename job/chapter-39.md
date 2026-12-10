@@ -1,8 +1,7 @@
 ---
-title: "Job 39 ASV | Read the Bible Online"
+title: "Job 39"
 linkTitle: "39"
-description: >
-  Read Job 39 Online | Knowest thou the time when the wild goats of the rock bring forth? Or canst thou mark when the hinds do calve...
+description: "Job 39 (ASV): Knowest thou the time when the wild goats of the rock bring forth? Or canst thou mark when the hinds do calve..."
 weight: 39
 ---
 

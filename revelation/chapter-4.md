@@ -1,8 +1,7 @@
 ---
-title: "Revelation 4 ASV | Read the Bible Online"
+title: "Revelation 4"
 linkTitle: "4"
-description: >
-  Read Revelation 4 Online | After these things I saw, and behold, a door opened in heaven, and the first voice that I heard, a voice as of a trumpet speaking with me, one saying, Come up hither, and I will show thee the things which must come to pass hereafter...
+description: "Revelation 4 (ASV): After these things I saw, and behold, a door opened in heaven, and the first voice that I heard, a voice as of a trumpet speaking with me, one saying, Come up hither, and I will show thee the things which must come to pass hereafter..."
 weight: 4
 ---
 

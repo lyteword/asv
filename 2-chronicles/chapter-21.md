@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 21 ASV | Read the Bible Online"
+title: "2 Chronicles 21"
 linkTitle: "21"
-description: >
-  Read 2 Chronicles 21 Online | And Jehoshaphat slept with his fathers, and was buried with his fathers in the city of David: and Jehoram his son reigned in his stead...
+description: "2 Chronicles 21 (ASV): And Jehoshaphat slept with his fathers, and was buried with his fathers in the city of David: and Jehoram his son reigned in his stead..."
 weight: 21
 ---
 

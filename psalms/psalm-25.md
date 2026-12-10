@@ -1,8 +1,7 @@
 ---
-title: "Psalm 25 ASV | Read the Bible Online"
+title: "Psalm 25"
 linkTitle: "25"
-description: >
-  Read Psalm 25 Online | A Psalm of David. Unto thee, O Jehovah, do I lift up my soul...
+description: "Psalm 25 (ASV): A Psalm of David. Unto thee, O Jehovah, do I lift up my soul..."
 weight: 25
 ---
 

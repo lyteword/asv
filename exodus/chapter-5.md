@@ -1,8 +1,7 @@
 ---
-title: "Exodus 5 ASV | Read the Bible Online"
+title: "Exodus 5"
 linkTitle: "5"
-description: >
-  Read Exodus 5 Online | And afterward Moses and Aaron came, and said unto Pharaoh, Thus saith Jehovah, the God of Israel, Let my people go, that they may hold a feast unto me in the wilderness...
+description: "Exodus 5 (ASV): And afterward Moses and Aaron came, and said unto Pharaoh, Thus saith Jehovah, the God of Israel, Let my people go, that they may hold a feast unto me in the wilderness..."
 weight: 5
 ---
 

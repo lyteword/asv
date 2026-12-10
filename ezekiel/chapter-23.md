@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 23 ASV | Read the Bible Online"
+title: "Ezekiel 23"
 linkTitle: "23"
-description: >
-  Read Ezekiel 23 Online | The word of Jehovah came again unto me, saying...
+description: "Ezekiel 23 (ASV): The word of Jehovah came again unto me, saying..."
 weight: 23
 ---
 

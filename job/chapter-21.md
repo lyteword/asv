@@ -1,8 +1,7 @@
 ---
-title: "Job 21 ASV | Read the Bible Online"
+title: "Job 21"
 linkTitle: "21"
-description: >
-  Read Job 21 Online | Then Job answered and said...
+description: "Job 21 (ASV): Then Job answered and said..."
 weight: 21
 ---
 

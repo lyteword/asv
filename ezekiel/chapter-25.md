@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 25 ASV | Read the Bible Online"
+title: "Ezekiel 25"
 linkTitle: "25"
-description: >
-  Read Ezekiel 25 Online | And the word of Jehovah came unto me, saying...
+description: "Ezekiel 25 (ASV): And the word of Jehovah came unto me, saying..."
 weight: 25
 ---
 

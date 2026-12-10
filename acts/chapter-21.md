@@ -1,8 +1,7 @@
 ---
-title: "Acts 21 ASV | Read the Bible Online"
+title: "Acts 21"
 linkTitle: "21"
-description: >
-  Read Acts 21 Online | And when it came to pass that we were parted from them and had set sail, we came with a straight course unto Cos, and the next day unto Rhodes, and from thence unto Patara...
+description: "Acts 21 (ASV): And when it came to pass that we were parted from them and had set sail, we came with a straight course unto Cos, and the next day unto Rhodes, and from thence unto Patara..."
 weight: 21
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 7 ASV | Read the Bible Online"
+title: "2 Kings 7"
 linkTitle: "7"
-description: >
-  Read 2 Kings 7 Online | And Elisha said, Hear ye the word of Jehovah: thus saith Jehovah, To-morrow about this time shall a measure of fine flour be sold for a shekel, and two measures of barley for a shekel, in the gate of Samaria...
+description: "2 Kings 7 (ASV): And Elisha said, Hear ye the word of Jehovah: thus saith Jehovah, To-morrow about this time shall a measure of fine flour be sold for a shekel, and two measures of barley for a shekel, in the gate of Samaria..."
 weight: 7
 ---
 

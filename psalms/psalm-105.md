@@ -1,8 +1,7 @@
 ---
-title: "Psalm 105 ASV | Read the Bible Online"
+title: "Psalm 105"
 linkTitle: "105"
-description: >
-  Read Psalm 105 Online | Oh give thanks unto Jehovah, call upon his name; Make known among the peoples his doings...
+description: "Psalm 105 (ASV): Oh give thanks unto Jehovah, call upon his name; Make known among the peoples his doings..."
 weight: 105
 ---
 

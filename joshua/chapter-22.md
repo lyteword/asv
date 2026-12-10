@@ -1,8 +1,7 @@
 ---
-title: "Joshua 22 ASV | Read the Bible Online"
+title: "Joshua 22"
 linkTitle: "22"
-description: >
-  Read Joshua 22 Online | Then Joshua called the Reubenites, and the Gadites, and the half-tribe of Manasseh...
+description: "Joshua 22 (ASV): Then Joshua called the Reubenites, and the Gadites, and the half-tribe of Manasseh..."
 weight: 22
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Haggai 2 ASV | Read the Bible Online"
+title: "Haggai 2"
 linkTitle: "2"
-description: >
-  Read Haggai 2 Online | In the seventh month, in the one and twentieth day of the month, came the word of Jehovah by Haggai the prophet, saying...
+description: "Haggai 2 (ASV): In the seventh month, in the one and twentieth day of the month, came the word of Jehovah by Haggai the prophet, saying..."
 weight: 2
 ---
 

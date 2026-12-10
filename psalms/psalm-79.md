@@ -1,8 +1,7 @@
 ---
-title: "Psalm 79 ASV | Read the Bible Online"
+title: "Psalm 79"
 linkTitle: "79"
-description: >
-  Read Psalm 79 Online | A Psalm of Asaph. O God, the nations are come into thine inheritance; Thy holy temple have they defiled; They have laid Jerusalem in heaps...
+description: "Psalm 79 (ASV): A Psalm of Asaph. O God, the nations are come into thine inheritance; Thy holy temple have they defiled; They have laid Jerusalem in heaps..."
 weight: 79
 ---
 

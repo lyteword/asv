@@ -1,8 +1,7 @@
 ---
-title: "Judges 12 ASV | Read the Bible Online"
+title: "Judges 12"
 linkTitle: "12"
-description: >
-  Read Judges 12 Online | And the men of Ephraim were gathered together, and passed northward; and they said unto Jephthah, Wherefore passedst thou over to fight against the children of Ammon, and didst not call us to go with thee? we will burn thy house upon thee with fire...
+description: "Judges 12 (ASV): And the men of Ephraim were gathered together, and passed northward; and they said unto Jephthah, Wherefore passedst thou over to fight against the children of Ammon, and didst not call us to go with thee? we will burn thy house upon thee with fire..."
 weight: 12
 ---
 

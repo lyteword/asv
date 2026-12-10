@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 20 ASV | Read the Bible Online"
+title: "Leviticus 20"
 linkTitle: "20"
-description: >
-  Read Leviticus 20 Online | And Jehovah spake unto Moses, saying...
+description: "Leviticus 20 (ASV): And Jehovah spake unto Moses, saying..."
 weight: 20
 ---
 

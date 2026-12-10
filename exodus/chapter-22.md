@@ -1,8 +1,7 @@
 ---
-title: "Exodus 22 ASV | Read the Bible Online"
+title: "Exodus 22"
 linkTitle: "22"
-description: >
-  Read Exodus 22 Online | If a man shall steal an ox, or a sheep, and kill it, or sell it; he shall pay five oxen for an ox, and four sheep for a sheep...
+description: "Exodus 22 (ASV): If a man shall steal an ox, or a sheep, and kill it, or sell it; he shall pay five oxen for an ox, and four sheep for a sheep..."
 weight: 22
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 37 ASV | Read the Bible Online"
+title: "Isaiah 37"
 linkTitle: "37"
-description: >
-  Read Isaiah 37 Online | And it came to pass, when king Hezekiah heard it, that he rent his clothes, and covered himself with sackcloth, and went into the house of Jehovah...
+description: "Isaiah 37 (ASV): And it came to pass, when king Hezekiah heard it, that he rent his clothes, and covered himself with sackcloth, and went into the house of Jehovah..."
 weight: 37
 ---
 

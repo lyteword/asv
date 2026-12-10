@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 1 ASV | Read the Bible Online"
+title: "2 Chronicles 1"
 linkTitle: "1"
-description: >
-  Read 2 Chronicles 1 Online | And Solomon the son of David was strengthened in his kingdom, and Jehovah his God was with him, and magnified him exceedingly...
+description: "2 Chronicles 1 (ASV): And Solomon the son of David was strengthened in his kingdom, and Jehovah his God was with him, and magnified him exceedingly..."
 weight: 1
 ---
 

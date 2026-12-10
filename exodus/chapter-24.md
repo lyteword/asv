@@ -1,8 +1,7 @@
 ---
-title: "Exodus 24 ASV | Read the Bible Online"
+title: "Exodus 24"
 linkTitle: "24"
-description: >
-  Read Exodus 24 Online | And he said unto Moses, Come up unto Jehovah, thou, and Aaron, Nadab, and Abihu, and seventy of the elders of Israel; and worship ye afar off...
+description: "Exodus 24 (ASV): And he said unto Moses, Come up unto Jehovah, thou, and Aaron, Nadab, and Abihu, and seventy of the elders of Israel; and worship ye afar off..."
 weight: 24
 ---
 

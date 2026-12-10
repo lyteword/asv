@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 8 ASV | Read the Bible Online"
+title: "Proverbs 8"
 linkTitle: "8"
-description: >
-  Read Proverbs 8 Online | Doth not wisdom cry, And understanding put forth her voice...
+description: "Proverbs 8 (ASV): Doth not wisdom cry, And understanding put forth her voice..."
 weight: 8
 ---
 

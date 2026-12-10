@@ -1,8 +1,7 @@
 ---
-title: "Job 37 ASV | Read the Bible Online"
+title: "Job 37"
 linkTitle: "37"
-description: >
-  Read Job 37 Online | Yea, at this my heart trembleth, And is moved out of its place...
+description: "Job 37 (ASV): Yea, at this my heart trembleth, And is moved out of its place..."
 weight: 37
 ---
 

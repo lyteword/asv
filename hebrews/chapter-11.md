@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 11 ASV | Read the Bible Online"
+title: "Hebrews 11"
 linkTitle: "11"
-description: >
-  Read Hebrews 11 Online | Now faith is assurance of things hoped for, a conviction of things not seen...
+description: "Hebrews 11 (ASV): Now faith is assurance of things hoped for, a conviction of things not seen..."
 weight: 11
 ---
 

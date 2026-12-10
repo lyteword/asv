@@ -1,8 +1,7 @@
 ---
-title: "Psalm 53 ASV | Read the Bible Online"
+title: "Psalm 53"
 linkTitle: "53"
-description: >
-  Read Psalm 53 Online | For the Chief Musician; set to Mahalath. Maschil of David. The fool hath said in his heart, There is no God. Corrupt are they, and have done abominable iniquity; There is none that doeth good...
+description: "Psalm 53 (ASV): For the Chief Musician; set to Mahalath. Maschil of David. The fool hath said in his heart, There is no God. Corrupt are they, and have done abominable iniquity; There is none that doeth good..."
 weight: 53
 ---
 

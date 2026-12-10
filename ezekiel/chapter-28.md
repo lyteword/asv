@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 28 ASV | Read the Bible Online"
+title: "Ezekiel 28"
 linkTitle: "28"
-description: >
-  Read Ezekiel 28 Online | The word of Jehovah came again unto me, saying...
+description: "Ezekiel 28 (ASV): The word of Jehovah came again unto me, saying..."
 weight: 28
 ---
 

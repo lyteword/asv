@@ -1,8 +1,7 @@
 ---
-title: "Jude 1 ASV | Read the Bible Online"
+title: "Jude 1"
 linkTitle: "1"
-description: >
-  Read Jude 1 Online | Jude, a servant of Jesus Christ, and brother of James, to them that are called, beloved in God the Father, and kept for Jesus Christ...
+description: "Jude 1 (ASV): Jude, a servant of Jesus Christ, and brother of James, to them that are called, beloved in God the Father, and kept for Jesus Christ..."
 weight: 1
 ---
 

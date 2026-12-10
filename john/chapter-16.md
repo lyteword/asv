@@ -1,8 +1,7 @@
 ---
-title: "John 16 ASV | Read the Bible Online"
+title: "John 16"
 linkTitle: "16"
-description: >
-  Read John 16 Online | These things have I spoken unto you, that ye should not be caused to stumble...
+description: "John 16 (ASV): These things have I spoken unto you, that ye should not be caused to stumble..."
 weight: 16
 ---
 

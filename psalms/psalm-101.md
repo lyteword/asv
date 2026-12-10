@@ -1,8 +1,7 @@
 ---
-title: "Psalm 101 ASV | Read the Bible Online"
+title: "Psalm 101"
 linkTitle: "101"
-description: >
-  Read Psalm 101 Online | A Psalm of David. I will sing of lovingkindness and justice: Unto thee, O Jehovah, will I sing praises...
+description: "Psalm 101 (ASV): A Psalm of David. I will sing of lovingkindness and justice: Unto thee, O Jehovah, will I sing praises..."
 weight: 101
 ---
 

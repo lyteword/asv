@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 14 ASV | Read the Bible Online"
+title: "Jeremiah 14"
 linkTitle: "14"
-description: >
-  Read Jeremiah 14 Online | The word of Jehovah that came to Jeremiah concerning the drought...
+description: "Jeremiah 14 (ASV): The word of Jehovah that came to Jeremiah concerning the drought..."
 weight: 14
 ---
 

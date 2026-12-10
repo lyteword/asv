@@ -1,8 +1,7 @@
 ---
-title: "Romans 4 ASV | Read the Bible Online"
+title: "Romans 4"
 linkTitle: "4"
-description: >
-  Read Romans 4 Online | What then shall we say that Abraham, our forefather, hath found according to the flesh...
+description: "Romans 4 (ASV): What then shall we say that Abraham, our forefather, hath found according to the flesh..."
 weight: 4
 ---
 

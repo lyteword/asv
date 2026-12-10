@@ -1,8 +1,7 @@
 ---
-title: "Psalm 128 ASV | Read the Bible Online"
+title: "Psalm 128"
 linkTitle: "128"
-description: >
-  Read Psalm 128 Online | A Song of Ascents. Blessed is every one that feareth Jehovah, That walketh in his ways...
+description: "Psalm 128 (ASV): A Song of Ascents. Blessed is every one that feareth Jehovah, That walketh in his ways..."
 weight: 128
 ---
 

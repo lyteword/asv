@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 26 ASV | Read the Bible Online"
+title: "Leviticus 26"
 linkTitle: "26"
-description: >
-  Read Leviticus 26 Online | Ye shall make you no idols, neither shall ye rear you up a graven image, or a pillar, neither shall ye place any figured stone in your land, to bow down unto it: for I am Jehovah your God...
+description: "Leviticus 26 (ASV): Ye shall make you no idols, neither shall ye rear you up a graven image, or a pillar, neither shall ye place any figured stone in your land, to bow down unto it: for I am Jehovah your God..."
 weight: 26
 ---
 

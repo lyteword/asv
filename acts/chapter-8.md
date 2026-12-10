@@ -1,8 +1,7 @@
 ---
-title: "Acts 8 ASV | Read the Bible Online"
+title: "Acts 8"
 linkTitle: "8"
-description: >
-  Read Acts 8 Online | And Saul was consenting unto his death. And there arose on that day a great persecution against the church which was in Jerusalem; and they were all scattered abroad throughout the regions of Judæa and Samaria, except the apostles...
+description: "Acts 8 (ASV): And Saul was consenting unto his death. And there arose on that day a great persecution against the church which was in Jerusalem; and they were all scattered abroad throughout the regions of Judæa and Samaria, except the apostles..."
 weight: 8
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Job 42 ASV | Read the Bible Online"
+title: "Job 42"
 linkTitle: "42"
-description: >
-  Read Job 42 Online | Then Job answered Jehovah, and said...
+description: "Job 42 (ASV): Then Job answered Jehovah, and said..."
 weight: 42
 ---
 

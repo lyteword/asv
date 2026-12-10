@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 7 ASV | Read the Bible Online"
+title: "Ezekiel 7"
 linkTitle: "7"
-description: >
-  Read Ezekiel 7 Online | Moreover the word of Jehovah came unto me, saying...
+description: "Ezekiel 7 (ASV): Moreover the word of Jehovah came unto me, saying..."
 weight: 7
 ---
 

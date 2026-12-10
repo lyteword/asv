@@ -1,8 +1,7 @@
 ---
-title: "Hosea 5 ASV | Read the Bible Online"
+title: "Hosea 5"
 linkTitle: "5"
-description: >
-  Read Hosea 5 Online | Hear this, O ye priests, and hearken, O house of Israel, and give ear, O house of the king; for unto you pertaineth the judgment; for ye have been a snare at Mizpah, and a net spread upon Tabor...
+description: "Hosea 5 (ASV): Hear this, O ye priests, and hearken, O house of Israel, and give ear, O house of the king; for unto you pertaineth the judgment; for ye have been a snare at Mizpah, and a net spread upon Tabor..."
 weight: 5
 ---
 

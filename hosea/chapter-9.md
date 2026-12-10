@@ -1,8 +1,7 @@
 ---
-title: "Hosea 9 ASV | Read the Bible Online"
+title: "Hosea 9"
 linkTitle: "9"
-description: >
-  Read Hosea 9 Online | Rejoice not, O Israel, for joy, like the peoples; for thou hast played the harlot, departing from thy God; thou hast loved hire upon every grain-floor...
+description: "Hosea 9 (ASV): Rejoice not, O Israel, for joy, like the peoples; for thou hast played the harlot, departing from thy God; thou hast loved hire upon every grain-floor..."
 weight: 9
 ---
 

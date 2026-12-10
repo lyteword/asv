@@ -1,8 +1,7 @@
 ---
-title: "Psalm 104 ASV | Read the Bible Online"
+title: "Psalm 104"
 linkTitle: "104"
-description: >
-  Read Psalm 104 Online | Bless Jehovah, O my soul. O Jehovah my God, thou art very great; Thou art clothed with honor and majesty...
+description: "Psalm 104 (ASV): Bless Jehovah, O my soul. O Jehovah my God, thou art very great; Thou art clothed with honor and majesty..."
 weight: 104
 ---
 

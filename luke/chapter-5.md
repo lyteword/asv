@@ -1,8 +1,7 @@
 ---
-title: "Luke 5 ASV | Read the Bible Online"
+title: "Luke 5"
 linkTitle: "5"
-description: >
-  Read Luke 5 Online | Now it came to pass, while the multitude pressed upon him and heard the word of God, that he was standing by the lake of Gennesaret...
+description: "Luke 5 (ASV): Now it came to pass, while the multitude pressed upon him and heard the word of God, that he was standing by the lake of Gennesaret..."
 weight: 5
 ---
 

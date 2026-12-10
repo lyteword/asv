@@ -1,8 +1,7 @@
 ---
-title: "Colossians 4 ASV | Read the Bible Online"
+title: "Colossians 4"
 linkTitle: "4"
-description: >
-  Read Colossians 4 Online | Masters, render unto your servants that which is just and equal; knowing that ye also have a Master in heaven...
+description: "Colossians 4 (ASV): Masters, render unto your servants that which is just and equal; knowing that ye also have a Master in heaven..."
 weight: 4
 ---
 

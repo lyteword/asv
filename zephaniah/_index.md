@@ -1,16 +1,8 @@
 ---
-title: "Zephaniah ASV | Read the Bible Online"
+title: "Zephaniah"
 linkTitle: "Zephaniah"
+description: "Read Zephaniah in the American Standard Version (ASV)."
+group: "Old Testament"
 weight: 36
-description: >
-  Read Zephaniah from the American Standard Version (ASV) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# Zephaniah
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< card link="./chapter-2" title="Chapter 2" icon="book-open" >}}
-{{< card link="./chapter-3" title="Chapter 3" icon="book-open" >}}
-{{< /cards >}}

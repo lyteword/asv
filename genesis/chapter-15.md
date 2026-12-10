@@ -1,8 +1,7 @@
 ---
-title: "Genesis 15 ASV | Read the Bible Online"
+title: "Genesis 15"
 linkTitle: "15"
-description: >
-  Read Genesis 15 Online | After these things the word of Jehovah came unto Abram in a vision, saying, Fear not, Abram: I am thy shield, and thy exceeding great reward...
+description: "Genesis 15 (ASV): After these things the word of Jehovah came unto Abram in a vision, saying, Fear not, Abram: I am thy shield, and thy exceeding great reward..."
 weight: 15
 ---
 

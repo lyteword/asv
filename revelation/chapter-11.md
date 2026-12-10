@@ -1,8 +1,7 @@
 ---
-title: "Revelation 11 ASV | Read the Bible Online"
+title: "Revelation 11"
 linkTitle: "11"
-description: >
-  Read Revelation 11 Online | And there was given me a reed like unto a rod: and one said, Rise, and measure the temple of God, and the altar, and them that worship therein...
+description: "Revelation 11 (ASV): And there was given me a reed like unto a rod: and one said, Rise, and measure the temple of God, and the altar, and them that worship therein..."
 weight: 11
 ---
 

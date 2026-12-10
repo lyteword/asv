@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 21 ASV | Read the Bible Online"
+title: "Deuteronomy 21"
 linkTitle: "21"
-description: >
-  Read Deuteronomy 21 Online | If one be found slain in the land which Jehovah thy God giveth thee to possess it, lying in the field, and it be not known who hath smitten him...
+description: "Deuteronomy 21 (ASV): If one be found slain in the land which Jehovah thy God giveth thee to possess it, lying in the field, and it be not known who hath smitten him..."
 weight: 21
 ---
 

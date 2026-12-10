@@ -1,8 +1,7 @@
 ---
-title: "Psalm 126 ASV | Read the Bible Online"
+title: "Psalm 126"
 linkTitle: "126"
-description: >
-  Read Psalm 126 Online | A Song of Ascents. When Jehovah brought back those that returned to Zion, We were like unto them that dream...
+description: "Psalm 126 (ASV): A Song of Ascents. When Jehovah brought back those that returned to Zion, We were like unto them that dream..."
 weight: 126
 ---
 

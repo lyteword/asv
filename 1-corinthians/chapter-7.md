@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 7 ASV | Read the Bible Online"
+title: "1 Corinthians 7"
 linkTitle: "7"
-description: >
-  Read 1 Corinthians 7 Online | Now concerning the things whereof ye wrote: It is good for a man not to touch a woman...
+description: "1 Corinthians 7 (ASV): Now concerning the things whereof ye wrote: It is good for a man not to touch a woman..."
 weight: 7
 ---
 

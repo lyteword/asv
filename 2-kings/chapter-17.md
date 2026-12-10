@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 17 ASV | Read the Bible Online"
+title: "2 Kings 17"
 linkTitle: "17"
-description: >
-  Read 2 Kings 17 Online | In the twelfth year of Ahaz king of Judah began Hoshea the son of Elah to reign in Samaria over Israel, and reigned nine years...
+description: "2 Kings 17 (ASV): In the twelfth year of Ahaz king of Judah began Hoshea the son of Elah to reign in Samaria over Israel, and reigned nine years..."
 weight: 17
 ---
 

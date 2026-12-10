@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 1 ASV | Read the Bible Online"
+title: "Leviticus 1"
 linkTitle: "1"
-description: >
-  Read Leviticus 1 Online | And Jehovah called unto Moses, and spake unto him out of the tent of meeting, saying...
+description: "Leviticus 1 (ASV): And Jehovah called unto Moses, and spake unto him out of the tent of meeting, saying..."
 weight: 1
 ---
 

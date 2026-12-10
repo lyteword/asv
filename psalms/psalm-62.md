@@ -1,8 +1,7 @@
 ---
-title: "Psalm 62 ASV | Read the Bible Online"
+title: "Psalm 62"
 linkTitle: "62"
-description: >
-  Read Psalm 62 Online | For the Chief Musician; after the manner of Jeduthun. A Psalm of David. My soul waiteth in silence for God only: From him cometh my salvation...
+description: "Psalm 62 (ASV): For the Chief Musician; after the manner of Jeduthun. A Psalm of David. My soul waiteth in silence for God only: From him cometh my salvation..."
 weight: 62
 ---
 

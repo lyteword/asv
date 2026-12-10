@@ -1,8 +1,7 @@
 ---
-title: "Psalm 83 ASV | Read the Bible Online"
+title: "Psalm 83"
 linkTitle: "83"
-description: >
-  Read Psalm 83 Online | A Song, a Psalm of Asaph. O God, keep not thou silence: Hold not thy peace, and be not still, O God...
+description: "Psalm 83 (ASV): A Song, a Psalm of Asaph. O God, keep not thou silence: Hold not thy peace, and be not still, O God..."
 weight: 83
 ---
 

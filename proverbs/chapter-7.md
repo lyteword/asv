@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 7 ASV | Read the Bible Online"
+title: "Proverbs 7"
 linkTitle: "7"
-description: >
-  Read Proverbs 7 Online | My son, keep my words, And lay up my commandments with thee...
+description: "Proverbs 7 (ASV): My son, keep my words, And lay up my commandments with thee..."
 weight: 7
 ---
 

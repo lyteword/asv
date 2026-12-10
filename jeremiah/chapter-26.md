@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 26 ASV | Read the Bible Online"
+title: "Jeremiah 26"
 linkTitle: "26"
-description: >
-  Read Jeremiah 26 Online | In the beginning of the reign of Jehoiakim the son of Josiah, king of Judah, came this word from Jehovah, saying...
+description: "Jeremiah 26 (ASV): In the beginning of the reign of Jehoiakim the son of Josiah, king of Judah, came this word from Jehovah, saying..."
 weight: 26
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Exodus 35 ASV | Read the Bible Online"
+title: "Exodus 35"
 linkTitle: "35"
-description: >
-  Read Exodus 35 Online | And Moses assembled all the congregation of the children of Israel, and said unto them, These are the words which Jehovah hath commanded, that ye should do them...
+description: "Exodus 35 (ASV): And Moses assembled all the congregation of the children of Israel, and said unto them, These are the words which Jehovah hath commanded, that ye should do them..."
 weight: 35
 ---
 

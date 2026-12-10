@@ -1,8 +1,7 @@
 ---
-title: "John 7 ASV | Read the Bible Online"
+title: "John 7"
 linkTitle: "7"
-description: >
-  Read John 7 Online | And after these things Jesus walked in Galilee: for he would not walk in Judæa, because the Jews sought to kill him...
+description: "John 7 (ASV): And after these things Jesus walked in Galilee: for he would not walk in Judæa, because the Jews sought to kill him..."
 weight: 7
 ---
 

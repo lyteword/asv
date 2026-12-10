@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 22 ASV | Read the Bible Online"
+title: "Proverbs 22"
 linkTitle: "22"
-description: >
-  Read Proverbs 22 Online | A good name is rather to be chosen than great riches, And loving favor rather than silver and gold...
+description: "Proverbs 22 (ASV): A good name is rather to be chosen than great riches, And loving favor rather than silver and gold..."
 weight: 22
 ---
 

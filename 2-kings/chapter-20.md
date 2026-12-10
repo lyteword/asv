@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 20 ASV | Read the Bible Online"
+title: "2 Kings 20"
 linkTitle: "20"
-description: >
-  Read 2 Kings 20 Online | In those days was Hezekiah sick unto death. And Isaiah the prophet the son of Amoz came to him, and said unto him, Thus saith Jehovah, Set thy house in order; for thou shalt die, and not live...
+description: "2 Kings 20 (ASV): In those days was Hezekiah sick unto death. And Isaiah the prophet the son of Amoz came to him, and said unto him, Thus saith Jehovah, Set thy house in order; for thou shalt die, and not live..."
 weight: 20
 ---
 

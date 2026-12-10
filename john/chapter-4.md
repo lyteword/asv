@@ -1,8 +1,7 @@
 ---
-title: "John 4 ASV | Read the Bible Online"
+title: "John 4"
 linkTitle: "4"
-description: >
-  Read John 4 Online | When therefore the Lord knew that the Pharisees had heard that Jesus was making and baptizing more disciples than John...
+description: "John 4 (ASV): When therefore the Lord knew that the Pharisees had heard that Jesus was making and baptizing more disciples than John..."
 weight: 4
 ---
 

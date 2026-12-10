@@ -1,8 +1,7 @@
 ---
-title: "Psalm 3 ASV | Read the Bible Online"
+title: "Psalm 3"
 linkTitle: "3"
-description: >
-  Read Psalm 3 Online | A Psalm of David, when he fled from Absalom his son. Jehovah, how are mine adversaries increased! Many are they that rise up against me...
+description: "Psalm 3 (ASV): A Psalm of David, when he fled from Absalom his son. Jehovah, how are mine adversaries increased! Many are they that rise up against me..."
 weight: 3
 ---
 

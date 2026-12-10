@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 9 ASV | Read the Bible Online"
+title: "Proverbs 9"
 linkTitle: "9"
-description: >
-  Read Proverbs 9 Online | Wisdom hath builded her house; She hath hewn out her seven pillars...
+description: "Proverbs 9 (ASV): Wisdom hath builded her house; She hath hewn out her seven pillars..."
 weight: 9
 ---
 

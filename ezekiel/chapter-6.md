@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 6 ASV | Read the Bible Online"
+title: "Ezekiel 6"
 linkTitle: "6"
-description: >
-  Read Ezekiel 6 Online | And the word of Jehovah came unto me, saying...
+description: "Ezekiel 6 (ASV): And the word of Jehovah came unto me, saying..."
 weight: 6
 ---
 

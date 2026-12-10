@@ -1,8 +1,7 @@
 ---
-title: "Job 8 ASV | Read the Bible Online"
+title: "Job 8"
 linkTitle: "8"
-description: >
-  Read Job 8 Online | Then answered Bildad the Shuhite, and said...
+description: "Job 8 (ASV): Then answered Bildad the Shuhite, and said..."
 weight: 8
 ---
 

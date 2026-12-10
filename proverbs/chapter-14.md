@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 14 ASV | Read the Bible Online"
+title: "Proverbs 14"
 linkTitle: "14"
-description: >
-  Read Proverbs 14 Online | Every wise woman buildeth her house; But the foolish plucketh it down with her own hands...
+description: "Proverbs 14 (ASV): Every wise woman buildeth her house; But the foolish plucketh it down with her own hands..."
 weight: 14
 ---
 

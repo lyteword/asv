@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 12 ASV | Read the Bible Online"
+title: "Jeremiah 12"
 linkTitle: "12"
-description: >
-  Read Jeremiah 12 Online | Righteous art thou, O Jehovah, when I contend with thee; yet would I reason the cause with thee: wherefore doth the way of the wicked prosper? wherefore are all they at ease that deal very treacherously...
+description: "Jeremiah 12 (ASV): Righteous art thou, O Jehovah, when I contend with thee; yet would I reason the cause with thee: wherefore doth the way of the wicked prosper? wherefore are all they at ease that deal very treacherously..."
 weight: 12
 ---
 

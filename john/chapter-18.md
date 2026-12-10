@@ -1,8 +1,7 @@
 ---
-title: "John 18 ASV | Read the Bible Online"
+title: "John 18"
 linkTitle: "18"
-description: >
-  Read John 18 Online | When Jesus had spoken these words, he went forth with his disciples over the brook Kidron, where was a garden, into which he entered, himself and his disciples...
+description: "John 18 (ASV): When Jesus had spoken these words, he went forth with his disciples over the brook Kidron, where was a garden, into which he entered, himself and his disciples..."
 weight: 18
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 8 ASV | Read the Bible Online"
+title: "Isaiah 8"
 linkTitle: "8"
-description: >
-  Read Isaiah 8 Online | And Jehovah said unto me, Take thee a great tablet, and write upon it with the pen of a man, For Maher-shalal-hash-baz...
+description: "Isaiah 8 (ASV): And Jehovah said unto me, Take thee a great tablet, and write upon it with the pen of a man, For Maher-shalal-hash-baz..."
 weight: 8
 ---
 

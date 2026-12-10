@@ -1,8 +1,7 @@
 ---
-title: "Malachi 3 ASV | Read the Bible Online"
+title: "Malachi 3"
 linkTitle: "3"
-description: >
-  Read Malachi 3 Online | Behold, I send my messenger, and he shall prepare the way before me: and the Lord, whom ye seek, will suddenly come to his temple; and the messenger of the covenant, whom ye desire, behold, he cometh, saith Jehovah of hosts...
+description: "Malachi 3 (ASV): Behold, I send my messenger, and he shall prepare the way before me: and the Lord, whom ye seek, will suddenly come to his temple; and the messenger of the covenant, whom ye desire, behold, he cometh, saith Jehovah of hosts..."
 weight: 3
 ---
 

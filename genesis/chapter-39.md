@@ -1,8 +1,7 @@
 ---
-title: "Genesis 39 ASV | Read the Bible Online"
+title: "Genesis 39"
 linkTitle: "39"
-description: >
-  Read Genesis 39 Online | And Joseph was brought down to Egypt; and Potiphar, an officer of Pharaoh’s, the captain of the guard, an Egyptian, bought him of the hand of the Ishmaelites, that had brought him down thither...
+description: "Genesis 39 (ASV): And Joseph was brought down to Egypt; and Potiphar, an officer of Pharaoh’s, the captain of the guard, an Egyptian, bought him of the hand of the Ishmaelites, that had brought him down thither..."
 weight: 39
 ---
 

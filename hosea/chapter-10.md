@@ -1,8 +1,7 @@
 ---
-title: "Hosea 10 ASV | Read the Bible Online"
+title: "Hosea 10"
 linkTitle: "10"
-description: >
-  Read Hosea 10 Online | Israel is a luxuriant vine, that putteth forth his fruit: according to the abundance of his fruit he hath multiplied his altars; according to the goodness of their land they have made goodly pillars...
+description: "Hosea 10 (ASV): Israel is a luxuriant vine, that putteth forth his fruit: according to the abundance of his fruit he hath multiplied his altars; according to the goodness of their land they have made goodly pillars..."
 weight: 10
 ---
 

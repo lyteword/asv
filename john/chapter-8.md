@@ -1,8 +1,7 @@
 ---
-title: "John 8 ASV | Read the Bible Online"
+title: "John 8"
 linkTitle: "8"
-description: >
-  Read John 8 Online | but Jesus went unto the mount of Olives...
+description: "John 8 (ASV): but Jesus went unto the mount of Olives..."
 weight: 8
 ---
 

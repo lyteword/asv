@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 11 ASV | Read the Bible Online"
+title: "2 Corinthians 11"
 linkTitle: "11"
-description: >
-  Read 2 Corinthians 11 Online | Would that ye could bear with me in a little foolishness: but indeed ye do bear with me...
+description: "2 Corinthians 11 (ASV): Would that ye could bear with me in a little foolishness: but indeed ye do bear with me..."
 weight: 11
 ---
 

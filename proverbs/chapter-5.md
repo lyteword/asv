@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 5 ASV | Read the Bible Online"
+title: "Proverbs 5"
 linkTitle: "5"
-description: >
-  Read Proverbs 5 Online | My son, attend unto my wisdom; Incline thine ear to my understanding...
+description: "Proverbs 5 (ASV): My son, attend unto my wisdom; Incline thine ear to my understanding..."
 weight: 5
 ---
 

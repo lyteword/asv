@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 12 ASV | Read the Bible Online"
+title: "2 Corinthians 12"
 linkTitle: "12"
-description: >
-  Read 2 Corinthians 12 Online | I must needs glory, though it is not expedient; but I will come to visions and revelations of the Lord...
+description: "2 Corinthians 12 (ASV): I must needs glory, though it is not expedient; but I will come to visions and revelations of the Lord..."
 weight: 12
 ---
 

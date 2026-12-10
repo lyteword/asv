@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 25 ASV | Read the Bible Online"
+title: "Isaiah 25"
 linkTitle: "25"
-description: >
-  Read Isaiah 25 Online | O Jehovah, thou art my God; I will exalt thee, I will praise thy name; for thou hast done wonderful things, even counsels of old, in faithfulness and truth...
+description: "Isaiah 25 (ASV): O Jehovah, thou art my God; I will exalt thee, I will praise thy name; for thou hast done wonderful things, even counsels of old, in faithfulness and truth..."
 weight: 25
 ---
 

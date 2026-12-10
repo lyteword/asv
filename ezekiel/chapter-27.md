@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 27 ASV | Read the Bible Online"
+title: "Ezekiel 27"
 linkTitle: "27"
-description: >
-  Read Ezekiel 27 Online | The word of Jehovah came again unto me, saying...
+description: "Ezekiel 27 (ASV): The word of Jehovah came again unto me, saying..."
 weight: 27
 ---
 

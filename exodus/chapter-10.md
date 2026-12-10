@@ -1,8 +1,7 @@
 ---
-title: "Exodus 10 ASV | Read the Bible Online"
+title: "Exodus 10"
 linkTitle: "10"
-description: >
-  Read Exodus 10 Online | And Jehovah said unto Moses, Go in unto Pharaoh: for I have hardened his heart, and the heart of his servants, that I may show these my signs in the midst of them...
+description: "Exodus 10 (ASV): And Jehovah said unto Moses, Go in unto Pharaoh: for I have hardened his heart, and the heart of his servants, that I may show these my signs in the midst of them..."
 weight: 10
 ---
 
