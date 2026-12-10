@@ -1,8 +1,7 @@
 ---
-title: "Job 4 ASV | Read the Bible Online"
+title: "Job 4"
 linkTitle: "4"
-description: >
-  Read Job 4 Online | Then answered Eliphaz the Temanite, and said...
+description: "Job 4 (ASV): Then answered Eliphaz the Temanite, and said..."
 weight: 4
 ---
 

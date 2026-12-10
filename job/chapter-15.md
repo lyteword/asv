@@ -1,8 +1,7 @@
 ---
-title: "Job 15 ASV | Read the Bible Online"
+title: "Job 15"
 linkTitle: "15"
-description: >
-  Read Job 15 Online | Then answered Eliphaz the Temanite, and said...
+description: "Job 15 (ASV): Then answered Eliphaz the Temanite, and said..."
 weight: 15
 ---
 

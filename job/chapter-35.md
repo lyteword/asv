@@ -1,8 +1,7 @@
 ---
-title: "Job 35 ASV | Read the Bible Online"
+title: "Job 35"
 linkTitle: "35"
-description: >
-  Read Job 35 Online | Moreover Elihu answered and said...
+description: "Job 35 (ASV): Moreover Elihu answered and said..."
 weight: 35
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Job 41 ASV | Read the Bible Online"
+title: "Job 41"
 linkTitle: "41"
-description: >
-  Read Job 41 Online | Canst thou draw out leviathan with a fishhook? Or press down his tongue with a cord...
+description: "Job 41 (ASV): Canst thou draw out leviathan with a fishhook? Or press down his tongue with a cord..."
 weight: 41
 ---
 

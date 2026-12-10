@@ -1,8 +1,7 @@
 ---
-title: "Job 7 ASV | Read the Bible Online"
+title: "Job 7"
 linkTitle: "7"
-description: >
-  Read Job 7 Online | Is there not a warfare to man upon earth? And are not his days like the days of a hireling...
+description: "Job 7 (ASV): Is there not a warfare to man upon earth? And are not his days like the days of a hireling..."
 weight: 7
 ---
 

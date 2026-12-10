@@ -1,8 +1,7 @@
 ---
-title: "Job 38 ASV | Read the Bible Online"
+title: "Job 38"
 linkTitle: "38"
-description: >
-  Read Job 38 Online | Then Jehovah answered Job out of the whirlwind, and said...
+description: "Job 38 (ASV): Then Jehovah answered Job out of the whirlwind, and said..."
 weight: 38
 ---
 
