@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 10 ASV | Read the Bible Online"
+title: "Ecclesiastes 10"
 linkTitle: "10"
-description: >
-  Read Ecclesiastes 10 Online | Dead flies cause the oil of the perfumer to send forth an evil odor; so doth a little folly outweigh wisdom and honor...
+description: "Ecclesiastes 10 (ASV): Dead flies cause the oil of the perfumer to send forth an evil odor; so doth a little folly outweigh wisdom and honor..."
 weight: 10
 ---
 
