@@ -1,8 +1,7 @@
 ---
-title: "Habakkuk 3 ASV | Read the Bible Online"
+title: "Habakkuk 3"
 linkTitle: "3"
-description: >
-  Read Habakkuk 3 Online | A prayer of Habakkuk the prophet, set to Shigionoth...
+description: "Habakkuk 3 (ASV): A prayer of Habakkuk the prophet, set to Shigionoth..."
 weight: 3
 ---
 
