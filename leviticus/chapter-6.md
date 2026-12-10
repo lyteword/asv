@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 6 ASV | Read the Bible Online"
+title: "Leviticus 6"
 linkTitle: "6"
-description: >
-  Read Leviticus 6 Online | And Jehovah spake unto Moses, saying...
+description: "Leviticus 6 (ASV): And Jehovah spake unto Moses, saying..."
 weight: 6
 ---
 

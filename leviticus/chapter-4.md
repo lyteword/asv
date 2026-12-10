@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 4 ASV | Read the Bible Online"
+title: "Leviticus 4"
 linkTitle: "4"
-description: >
-  Read Leviticus 4 Online | And Jehovah spake unto Moses, saying...
+description: "Leviticus 4 (ASV): And Jehovah spake unto Moses, saying..."
 weight: 4
 ---
 

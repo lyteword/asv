@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 16 ASV | Read the Bible Online"
+title: "Leviticus 16"
 linkTitle: "16"
-description: >
-  Read Leviticus 16 Online | And Jehovah spake unto Moses, after the death of the two sons of Aaron, when they drew near before Jehovah, and died...
+description: "Leviticus 16 (ASV): And Jehovah spake unto Moses, after the death of the two sons of Aaron, when they drew near before Jehovah, and died..."
 weight: 16
 ---
 

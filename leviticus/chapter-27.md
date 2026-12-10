@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 27 ASV | Read the Bible Online"
+title: "Leviticus 27"
 linkTitle: "27"
-description: >
-  Read Leviticus 27 Online | And Jehovah spake unto Moses, saying...
+description: "Leviticus 27 (ASV): And Jehovah spake unto Moses, saying..."
 weight: 27
 ---
 

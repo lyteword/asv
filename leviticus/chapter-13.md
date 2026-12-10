@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 13 ASV | Read the Bible Online"
+title: "Leviticus 13"
 linkTitle: "13"
-description: >
-  Read Leviticus 13 Online | And Jehovah spake unto Moses and unto Aaron, saying...
+description: "Leviticus 13 (ASV): And Jehovah spake unto Moses and unto Aaron, saying..."
 weight: 13
 ---
 
