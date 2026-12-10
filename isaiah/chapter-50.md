@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 50 ASV | Read the Bible Online"
+title: "Isaiah 50"
 linkTitle: "50"
-description: >
-  Read Isaiah 50 Online | Thus saith Jehovah, Where is the bill of your mother’s divorcement, wherewith I have put her away? or which of my creditors is it to whom I have sold you? Behold, for your iniquities were ye sold, and for your transgressions was your mother put away...
+description: "Isaiah 50 (ASV): Thus saith Jehovah, Where is the bill of your mother’s divorcement, wherewith I have put her away? or which of my creditors is it to whom I have sold you? Behold, for your iniquities were ye sold, and for your transgressions was your mother put away..."
 weight: 50
 ---
 

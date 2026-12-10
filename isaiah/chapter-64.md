@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 64 ASV | Read the Bible Online"
+title: "Isaiah 64"
 linkTitle: "64"
-description: >
-  Read Isaiah 64 Online | Oh that thou wouldest rend the heavens, that thou wouldest come down, that the mountains might quake at thy presence...
+description: "Isaiah 64 (ASV): Oh that thou wouldest rend the heavens, that thou wouldest come down, that the mountains might quake at thy presence..."
 weight: 64
 ---
 

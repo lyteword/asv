@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 16 ASV | Read the Bible Online"
+title: "Isaiah 16"
 linkTitle: "16"
-description: >
-  Read Isaiah 16 Online | Send ye the lambs for the ruler of the land from Selah to the wilderness, unto the mount of the daughter of Zion...
+description: "Isaiah 16 (ASV): Send ye the lambs for the ruler of the land from Selah to the wilderness, unto the mount of the daughter of Zion..."
 weight: 16
 ---
 

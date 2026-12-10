@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 44 ASV | Read the Bible Online"
+title: "Isaiah 44"
 linkTitle: "44"
-description: >
-  Read Isaiah 44 Online | Yet now hear, O Jacob my servant, and Israel, who I have chosen...
+description: "Isaiah 44 (ASV): Yet now hear, O Jacob my servant, and Israel, who I have chosen..."
 weight: 44
 ---
 

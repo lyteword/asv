@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 24 ASV | Read the Bible Online"
+title: "Isaiah 24"
 linkTitle: "24"
-description: >
-  Read Isaiah 24 Online | Behold, Jehovah maketh the earth empty, and maketh it waste, and turneth it upside down, and scattereth abroad the inhabitants thereof...
+description: "Isaiah 24 (ASV): Behold, Jehovah maketh the earth empty, and maketh it waste, and turneth it upside down, and scattereth abroad the inhabitants thereof..."
 weight: 24
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 26 ASV | Read the Bible Online"
+title: "Isaiah 26"
 linkTitle: "26"
-description: >
-  Read Isaiah 26 Online | In that day shall this song be sung in the land of Judah: We have a strong city; salvation will he appoint for walls and bulwarks...
+description: "Isaiah 26 (ASV): In that day shall this song be sung in the land of Judah: We have a strong city; salvation will he appoint for walls and bulwarks..."
 weight: 26
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 56 ASV | Read the Bible Online"
+title: "Isaiah 56"
 linkTitle: "56"
-description: >
-  Read Isaiah 56 Online | Thus saith Jehovah, Keep ye justice, and do righteousness; for my salvation is near to come, and my righteousness to be revealed...
+description: "Isaiah 56 (ASV): Thus saith Jehovah, Keep ye justice, and do righteousness; for my salvation is near to come, and my righteousness to be revealed..."
 weight: 56
 ---
 
