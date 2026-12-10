@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 6 ASV | Read the Bible Online"
+title: "Zechariah 6"
 linkTitle: "6"
-description: >
-  Read Zechariah 6 Online | And again I lifted up mine eyes, and saw, and, behold, there came four chariots out from between two mountains; and the mountains were mountains of brass...
+description: "Zechariah 6 (ASV): And again I lifted up mine eyes, and saw, and, behold, there came four chariots out from between two mountains; and the mountains were mountains of brass..."
 weight: 6
 ---
 
