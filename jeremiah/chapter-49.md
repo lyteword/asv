@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 49 ASV | Read the Bible Online"
+title: "Jeremiah 49"
 linkTitle: "49"
-description: >
-  Read Jeremiah 49 Online | Of the children of Ammon. Thus saith Jehovah: Hath Israel no sons? hath he no heir? why then doth Malcam possess Gad, and his people dwell in the cities thereof...
+description: "Jeremiah 49 (ASV): Of the children of Ammon. Thus saith Jehovah: Hath Israel no sons? hath he no heir? why then doth Malcam possess Gad, and his people dwell in the cities thereof..."
 weight: 49
 ---
 

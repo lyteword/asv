@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 17 ASV | Read the Bible Online"
+title: "Jeremiah 17"
 linkTitle: "17"
-description: >
-  Read Jeremiah 17 Online | The sin of Judah is written with a pen of iron, and with the point of a diamond: it is graven upon the tablet of their heart, and upon the horns of your altars...
+description: "Jeremiah 17 (ASV): The sin of Judah is written with a pen of iron, and with the point of a diamond: it is graven upon the tablet of their heart, and upon the horns of your altars..."
 weight: 17
 ---
 

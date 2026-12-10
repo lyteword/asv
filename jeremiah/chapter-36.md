@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 36 ASV | Read the Bible Online"
+title: "Jeremiah 36"
 linkTitle: "36"
-description: >
-  Read Jeremiah 36 Online | And it came to pass in the fourth year of Jehoiakim the son of Josiah, king of Judah, that this word came unto Jeremiah from Jehovah, saying...
+description: "Jeremiah 36 (ASV): And it came to pass in the fourth year of Jehoiakim the son of Josiah, king of Judah, that this word came unto Jeremiah from Jehovah, saying..."
 weight: 36
 ---
 

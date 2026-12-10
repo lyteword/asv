@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 16 ASV | Read the Bible Online"
+title: "Jeremiah 16"
 linkTitle: "16"
-description: >
-  Read Jeremiah 16 Online | The word of Jehovah came also unto me, saying...
+description: "Jeremiah 16 (ASV): The word of Jehovah came also unto me, saying..."
 weight: 16
 ---
 

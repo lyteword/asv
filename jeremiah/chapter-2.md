@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 2 ASV | Read the Bible Online"
+title: "Jeremiah 2"
 linkTitle: "2"
-description: >
-  Read Jeremiah 2 Online | And the word of Jehovah came to me, saying...
+description: "Jeremiah 2 (ASV): And the word of Jehovah came to me, saying..."
 weight: 2
 ---
 
