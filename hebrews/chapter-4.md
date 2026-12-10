@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 4 ASV | Read the Bible Online"
+title: "Hebrews 4"
 linkTitle: "4"
-description: >
-  Read Hebrews 4 Online | Let us fear therefore, lest haply, a promise being left of entering into his rest, any one of you should seem to have come short of it...
+description: "Hebrews 4 (ASV): Let us fear therefore, lest haply, a promise being left of entering into his rest, any one of you should seem to have come short of it..."
 weight: 4
 ---
 
