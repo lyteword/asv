@@ -1,8 +1,7 @@
 ---
-title: "James 5 ASV | Read the Bible Online"
+title: "James 5"
 linkTitle: "5"
-description: >
-  Read James 5 Online | Come now, ye rich, weep and howl for your miseries that are coming upon you...
+description: "James 5 (ASV): Come now, ye rich, weep and howl for your miseries that are coming upon you..."
 weight: 5
 ---
 

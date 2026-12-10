@@ -1,8 +1,7 @@
 ---
-title: "James 3 ASV | Read the Bible Online"
+title: "James 3"
 linkTitle: "3"
-description: >
-  Read James 3 Online | Be not many of you teachers, my brethren, knowing that we shall receive heavier judgment...
+description: "James 3 (ASV): Be not many of you teachers, my brethren, knowing that we shall receive heavier judgment..."
 weight: 3
 ---
 
