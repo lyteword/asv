@@ -1,8 +1,7 @@
 ---
-title: "Psalm 61 ASV | Read the Bible Online"
+title: "Psalm 61"
 linkTitle: "61"
-description: >
-  Read Psalm 61 Online | For the Chief Musician; on a stringed instrument. A Psalm of David. Hear my cry, O God; Attend unto my prayer...
+description: "Psalm 61 (ASV): For the Chief Musician; on a stringed instrument. A Psalm of David. Hear my cry, O God; Attend unto my prayer..."
 weight: 61
 ---
 

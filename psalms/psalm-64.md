@@ -1,8 +1,7 @@
 ---
-title: "Psalm 64 ASV | Read the Bible Online"
+title: "Psalm 64"
 linkTitle: "64"
-description: >
-  Read Psalm 64 Online | For the Chief Musician. A Psalm of David. Hear my voice, O God, in my complaint: Preserve my life from fear of the enemy...
+description: "Psalm 64 (ASV): For the Chief Musician. A Psalm of David. Hear my voice, O God, in my complaint: Preserve my life from fear of the enemy..."
 weight: 64
 ---
 

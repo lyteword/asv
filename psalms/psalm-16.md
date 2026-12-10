@@ -1,8 +1,7 @@
 ---
-title: "Psalm 16 ASV | Read the Bible Online"
+title: "Psalm 16"
 linkTitle: "16"
-description: >
-  Read Psalm 16 Online | Michtam of David. Preserve me, O God; for in thee do I take refuge...
+description: "Psalm 16 (ASV): Michtam of David. Preserve me, O God; for in thee do I take refuge..."
 weight: 16
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 96 ASV | Read the Bible Online"
+title: "Psalm 96"
 linkTitle: "96"
-description: >
-  Read Psalm 96 Online | Oh sing unto Jehovah a new song: Sing unto Jehovah, all the earth...
+description: "Psalm 96 (ASV): Oh sing unto Jehovah a new song: Sing unto Jehovah, all the earth..."
 weight: 96
 ---
 

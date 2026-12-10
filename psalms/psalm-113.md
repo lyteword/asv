@@ -1,8 +1,7 @@
 ---
-title: "Psalm 113 ASV | Read the Bible Online"
+title: "Psalm 113"
 linkTitle: "113"
-description: >
-  Read Psalm 113 Online | Praise ye Jehovah. Praise, O ye servants of Jehovah, Praise the name of Jehovah...
+description: "Psalm 113 (ASV): Praise ye Jehovah. Praise, O ye servants of Jehovah, Praise the name of Jehovah..."
 weight: 113
 ---
 

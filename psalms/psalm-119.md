@@ -1,8 +1,7 @@
 ---
-title: "Psalm 119 ASV | Read the Bible Online"
+title: "Psalm 119"
 linkTitle: "119"
-description: >
-  Read Psalm 119 Online | Blessed are they that are perfect in the way, Who walk in the law of Jehovah...
+description: "Psalm 119 (ASV): Blessed are they that are perfect in the way, Who walk in the law of Jehovah..."
 weight: 119
 ---
 

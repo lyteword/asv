@@ -1,8 +1,7 @@
 ---
-title: "Psalm 118 ASV | Read the Bible Online"
+title: "Psalm 118"
 linkTitle: "118"
-description: >
-  Read Psalm 118 Online | Oh give thanks unto Jehovah; for he is good; For his lovingkindness endureth for ever...
+description: "Psalm 118 (ASV): Oh give thanks unto Jehovah; for he is good; For his lovingkindness endureth for ever..."
 weight: 118
 ---
 

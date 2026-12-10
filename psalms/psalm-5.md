@@ -1,8 +1,7 @@
 ---
-title: "Psalm 5 ASV | Read the Bible Online"
+title: "Psalm 5"
 linkTitle: "5"
-description: >
-  Read Psalm 5 Online | For the Chief Musician; with the Nehiloth. A Psalm of David. Give ear to my words, O Jehovah, Consider my meditation...
+description: "Psalm 5 (ASV): For the Chief Musician; with the Nehiloth. A Psalm of David. Give ear to my words, O Jehovah, Consider my meditation..."
 weight: 5
 ---
 

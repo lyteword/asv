@@ -1,8 +1,7 @@
 ---
-title: "Psalm 95 ASV | Read the Bible Online"
+title: "Psalm 95"
 linkTitle: "95"
-description: >
-  Read Psalm 95 Online | Oh come, let us sing unto Jehovah; Let us make a joyful noise to the rock of our salvation...
+description: "Psalm 95 (ASV): Oh come, let us sing unto Jehovah; Let us make a joyful noise to the rock of our salvation..."
 weight: 95
 ---
 

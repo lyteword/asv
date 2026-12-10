@@ -1,8 +1,7 @@
 ---
-title: "Psalm 60 ASV | Read the Bible Online"
+title: "Psalm 60"
 linkTitle: "60"
-description: >
-  Read Psalm 60 Online | For the Chief Musician; set to Shushan Eduth. Michtam of David, to teach; when he strove with Aram-naharaim and with Aram-zobah, and Joab returned, and smote of Edom in the Valley of Salt twelve thousand. O God thou hast cast us off, thou hast broken us down; Thou hast been angry; oh restore us again...
+description: "Psalm 60 (ASV): For the Chief Musician; set to Shushan Eduth. Michtam of David, to teach; when he strove with Aram-naharaim and with Aram-zobah, and Joab returned, and smote of Edom in the Valley of Salt twelve thousand. O God thou hast cast us off, thou hast broken us down; Thou hast been angry; oh restore us again..."
 weight: 60
 ---
 

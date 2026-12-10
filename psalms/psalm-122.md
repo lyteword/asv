@@ -1,8 +1,7 @@
 ---
-title: "Psalm 122 ASV | Read the Bible Online"
+title: "Psalm 122"
 linkTitle: "122"
-description: >
-  Read Psalm 122 Online | A Song of Ascents; of David. I was glad when they said unto me, Let us go unto the house of Jehovah...
+description: "Psalm 122 (ASV): A Song of Ascents; of David. I was glad when they said unto me, Let us go unto the house of Jehovah..."
 weight: 122
 ---
 

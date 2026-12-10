@@ -1,8 +1,7 @@
 ---
-title: "Psalm 121 ASV | Read the Bible Online"
+title: "Psalm 121"
 linkTitle: "121"
-description: >
-  Read Psalm 121 Online | A Song of Ascents. I will lift up mine eyes unto the mountains: From whence shall my help come...
+description: "Psalm 121 (ASV): A Song of Ascents. I will lift up mine eyes unto the mountains: From whence shall my help come..."
 weight: 121
 ---
 

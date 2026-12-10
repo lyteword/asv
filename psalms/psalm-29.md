@@ -1,8 +1,7 @@
 ---
-title: "Psalm 29 ASV | Read the Bible Online"
+title: "Psalm 29"
 linkTitle: "29"
-description: >
-  Read Psalm 29 Online | A Psalm of David. Ascribe unto Jehovah, O ye sons of the mighty, Ascribe unto Jehovah glory and strength...
+description: "Psalm 29 (ASV): A Psalm of David. Ascribe unto Jehovah, O ye sons of the mighty, Ascribe unto Jehovah glory and strength..."
 weight: 29
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 139 ASV | Read the Bible Online"
+title: "Psalm 139"
 linkTitle: "139"
-description: >
-  Read Psalm 139 Online | For the Chief Musician. A Psalm of David. O Jehovah, thou hast searched me, and known me...
+description: "Psalm 139 (ASV): For the Chief Musician. A Psalm of David. O Jehovah, thou hast searched me, and known me..."
 weight: 139
 ---
 

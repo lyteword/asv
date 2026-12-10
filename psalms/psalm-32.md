@@ -1,8 +1,7 @@
 ---
-title: "Psalm 32 ASV | Read the Bible Online"
+title: "Psalm 32"
 linkTitle: "32"
-description: >
-  Read Psalm 32 Online | A Psalm of David. Maschil. Blessed is he whose transgression is forgiven, Whose sin is covered...
+description: "Psalm 32 (ASV): A Psalm of David. Maschil. Blessed is he whose transgression is forgiven, Whose sin is covered..."
 weight: 32
 ---
 

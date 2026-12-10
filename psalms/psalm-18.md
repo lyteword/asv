@@ -1,8 +1,7 @@
 ---
-title: "Psalm 18 ASV | Read the Bible Online"
+title: "Psalm 18"
 linkTitle: "18"
-description: >
-  Read Psalm 18 Online | For the Chief Musician. A Psalm of David the servant of Jehovah, who spake unto Jehovah the words of this song in the day that Jehovah delivered him from the hand of all his enemies, and from the hand of Saul: and he said, I love thee, O Jehovah, my strength...
+description: "Psalm 18 (ASV): For the Chief Musician. A Psalm of David the servant of Jehovah, who spake unto Jehovah the words of this song in the day that Jehovah delivered him from the hand of all his enemies, and from the hand of Saul: and he said, I love thee, O Jehovah, my strength..."
 weight: 18
 ---
 

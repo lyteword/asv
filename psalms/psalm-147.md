@@ -1,8 +1,7 @@
 ---
-title: "Psalm 147 ASV | Read the Bible Online"
+title: "Psalm 147"
 linkTitle: "147"
-description: >
-  Read Psalm 147 Online | Praise ye Jehovah; For it is good to sing praises unto our God; For it is pleasant, and praise is comely...
+description: "Psalm 147 (ASV): Praise ye Jehovah; For it is good to sing praises unto our God; For it is pleasant, and praise is comely..."
 weight: 147
 ---
 

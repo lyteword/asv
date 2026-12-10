@@ -1,8 +1,7 @@
 ---
-title: "Psalm 129 ASV | Read the Bible Online"
+title: "Psalm 129"
 linkTitle: "129"
-description: >
-  Read Psalm 129 Online | A Song of Ascents. Many a time have they afflicted me from my youth up, Let Israel now say...
+description: "Psalm 129 (ASV): A Song of Ascents. Many a time have they afflicted me from my youth up, Let Israel now say..."
 weight: 129
 ---
 

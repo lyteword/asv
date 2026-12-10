@@ -1,8 +1,7 @@
 ---
-title: "Psalm 45 ASV | Read the Bible Online"
+title: "Psalm 45"
 linkTitle: "45"
-description: >
-  Read Psalm 45 Online | For the Chief Musician; set to Shoshannim. A Psalm of the sons of Korah. Maschil. A Song of loves. My heart overfloweth with a goodly matter; I speak the things which I have made touching the king: My tongue is the pen of a ready writer...
+description: "Psalm 45 (ASV): For the Chief Musician; set to Shoshannim. A Psalm of the sons of Korah. Maschil. A Song of loves. My heart overfloweth with a goodly matter; I speak the things which I have made touching the king: My tongue is the pen of a ready writer..."
 weight: 45
 ---
 

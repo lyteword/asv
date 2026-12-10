@@ -1,8 +1,7 @@
 ---
-title: "Psalm 130 ASV | Read the Bible Online"
+title: "Psalm 130"
 linkTitle: "130"
-description: >
-  Read Psalm 130 Online | A Song of Ascents. Out of the depths have I cried unto thee, O Jehovah...
+description: "Psalm 130 (ASV): A Song of Ascents. Out of the depths have I cried unto thee, O Jehovah..."
 weight: 130
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 12 ASV | Read the Bible Online"
+title: "Psalm 12"
 linkTitle: "12"
-description: >
-  Read Psalm 12 Online | For the Chief Musician; set to the Sheminith. A Psalm of David. Help, Jehovah; for the godly man ceaseth; For the faithful fail from among the children of men...
+description: "Psalm 12 (ASV): For the Chief Musician; set to the Sheminith. A Psalm of David. Help, Jehovah; for the godly man ceaseth; For the faithful fail from among the children of men..."
 weight: 12
 ---
 

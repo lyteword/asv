@@ -1,8 +1,7 @@
 ---
-title: "Psalm 34 ASV | Read the Bible Online"
+title: "Psalm 34"
 linkTitle: "34"
-description: >
-  Read Psalm 34 Online | A Psalm of David; when he changed his behavior before Abimelech, who drove him away, and he departed. I will bless Jehovah at all times: His praise shall continually be in my mouth...
+description: "Psalm 34 (ASV): A Psalm of David; when he changed his behavior before Abimelech, who drove him away, and he departed. I will bless Jehovah at all times: His praise shall continually be in my mouth..."
 weight: 34
 ---
 

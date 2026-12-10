@@ -1,8 +1,7 @@
 ---
-title: "Psalm 50 ASV | Read the Bible Online"
+title: "Psalm 50"
 linkTitle: "50"
-description: >
-  Read Psalm 50 Online | A Psalm of Asaph. The Mighty One, God, Jehovah, hath spoken, And called the earth from the rising of the sun unto the going down thereof...
+description: "Psalm 50 (ASV): A Psalm of Asaph. The Mighty One, God, Jehovah, hath spoken, And called the earth from the rising of the sun unto the going down thereof..."
 weight: 50
 ---
 

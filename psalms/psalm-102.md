@@ -1,8 +1,7 @@
 ---
-title: "Psalm 102 ASV | Read the Bible Online"
+title: "Psalm 102"
 linkTitle: "102"
-description: >
-  Read Psalm 102 Online | A Prayer of the afflicted, when he is overwhelmed, and poureth out his complaint before Jehovah. Hear my prayer, O Jehovah, And let my cry come unto thee...
+description: "Psalm 102 (ASV): A Prayer of the afflicted, when he is overwhelmed, and poureth out his complaint before Jehovah. Hear my prayer, O Jehovah, And let my cry come unto thee..."
 weight: 102
 ---
 

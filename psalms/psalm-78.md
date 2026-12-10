@@ -1,8 +1,7 @@
 ---
-title: "Psalm 78 ASV | Read the Bible Online"
+title: "Psalm 78"
 linkTitle: "78"
-description: >
-  Read Psalm 78 Online | Maschil of Asaph. Give ear, O my people, to my law: Incline your ears to the words of my mouth...
+description: "Psalm 78 (ASV): Maschil of Asaph. Give ear, O my people, to my law: Incline your ears to the words of my mouth..."
 weight: 78
 ---
 

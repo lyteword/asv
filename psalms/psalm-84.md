@@ -1,8 +1,7 @@
 ---
-title: "Psalm 84 ASV | Read the Bible Online"
+title: "Psalm 84"
 linkTitle: "84"
-description: >
-  Read Psalm 84 Online | For the Chief Musician; set to the Gittith. A Psalm of the sons of Korah. How amiable are thy tabernacles, O Jehovah of hosts...
+description: "Psalm 84 (ASV): For the Chief Musician; set to the Gittith. A Psalm of the sons of Korah. How amiable are thy tabernacles, O Jehovah of hosts..."
 weight: 84
 ---
 

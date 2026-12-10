@@ -1,8 +1,7 @@
 ---
-title: "Psalm 134 ASV | Read the Bible Online"
+title: "Psalm 134"
 linkTitle: "134"
-description: >
-  Read Psalm 134 Online | A Song of Ascents. Behold, bless ye Jehovah, all ye servants of Jehovah, That by night stand in the house of Jehovah...
+description: "Psalm 134 (ASV): A Song of Ascents. Behold, bless ye Jehovah, all ye servants of Jehovah, That by night stand in the house of Jehovah..."
 weight: 134
 ---
 

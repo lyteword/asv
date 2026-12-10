@@ -1,8 +1,7 @@
 ---
-title: "Psalm 19 ASV | Read the Bible Online"
+title: "Psalm 19"
 linkTitle: "19"
-description: >
-  Read Psalm 19 Online | For the Chief Musician. A Psalm of David. The heavens declare the glory of God; And the firmament showeth his handiwork...
+description: "Psalm 19 (ASV): For the Chief Musician. A Psalm of David. The heavens declare the glory of God; And the firmament showeth his handiwork..."
 weight: 19
 ---
 

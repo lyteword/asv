@@ -1,8 +1,7 @@
 ---
-title: "Psalm 51 ASV | Read the Bible Online"
+title: "Psalm 51"
 linkTitle: "51"
-description: >
-  Read Psalm 51 Online | For the Chief Musician. A Psalm of David; when Nathan the prophet came unto him, after he had gone in to Bath-sheba. Have mercy upon me, O God, according to thy lovingkindness: According to the multitude of thy tender mercies blot out my transgressions...
+description: "Psalm 51 (ASV): For the Chief Musician. A Psalm of David; when Nathan the prophet came unto him, after he had gone in to Bath-sheba. Have mercy upon me, O God, according to thy lovingkindness: According to the multitude of thy tender mercies blot out my transgressions..."
 weight: 51
 ---
 
