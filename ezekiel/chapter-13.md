@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 13 ASV | Read the Bible Online"
+title: "Ezekiel 13"
 linkTitle: "13"
-description: >
-  Read Ezekiel 13 Online | And the word of Jehovah came unto me, saying...
+description: "Ezekiel 13 (ASV): And the word of Jehovah came unto me, saying..."
 weight: 13
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 38 ASV | Read the Bible Online"
+title: "Ezekiel 38"
 linkTitle: "38"
-description: >
-  Read Ezekiel 38 Online | And the word of Jehovah came unto me, saying...
+description: "Ezekiel 38 (ASV): And the word of Jehovah came unto me, saying..."
 weight: 38
 ---
 

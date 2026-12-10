@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 4 ASV | Read the Bible Online"
+title: "Ezekiel 4"
 linkTitle: "4"
-description: >
-  Read Ezekiel 4 Online | Thou also, son of man, take thee a tile, and lay it before thee, and portray upon it a city, even Jerusalem...
+description: "Ezekiel 4 (ASV): Thou also, son of man, take thee a tile, and lay it before thee, and portray upon it a city, even Jerusalem..."
 weight: 4
 ---
 

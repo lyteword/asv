@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 35 ASV | Read the Bible Online"
+title: "Ezekiel 35"
 linkTitle: "35"
-description: >
-  Read Ezekiel 35 Online | Moreover the word of Jehovah came unto me, saying...
+description: "Ezekiel 35 (ASV): Moreover the word of Jehovah came unto me, saying..."
 weight: 35
 ---
 

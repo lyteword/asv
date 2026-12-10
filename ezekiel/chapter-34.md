@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 34 ASV | Read the Bible Online"
+title: "Ezekiel 34"
 linkTitle: "34"
-description: >
-  Read Ezekiel 34 Online | And the word of Jehovah came unto me, saying...
+description: "Ezekiel 34 (ASV): And the word of Jehovah came unto me, saying..."
 weight: 34
 ---
 

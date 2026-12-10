@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 42 ASV | Read the Bible Online"
+title: "Ezekiel 42"
 linkTitle: "42"
-description: >
-  Read Ezekiel 42 Online | Then he brought me forth into the outer court, the way toward the north: and he brought me into the chamber that was over against the separate place, and which was over against the building toward the north...
+description: "Ezekiel 42 (ASV): Then he brought me forth into the outer court, the way toward the north: and he brought me into the chamber that was over against the separate place, and which was over against the building toward the north..."
 weight: 42
 ---
 
