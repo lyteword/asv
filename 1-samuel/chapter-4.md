@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 4 ASV | Read the Bible Online"
+title: "1 Samuel 4"
 linkTitle: "4"
-description: >
-  Read 1 Samuel 4 Online | And the word of Samuel came to all Israel. Now Israel went out against the Philistines to battle, and encamped beside Eben-ezer: and the Philistines encamped in Aphek...
+description: "1 Samuel 4 (ASV): And the word of Samuel came to all Israel. Now Israel went out against the Philistines to battle, and encamped beside Eben-ezer: and the Philistines encamped in Aphek..."
 weight: 4
 ---
 
