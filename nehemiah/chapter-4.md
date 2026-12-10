@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 4 ASV | Read the Bible Online"
+title: "Nehemiah 4"
 linkTitle: "4"
-description: >
-  Read Nehemiah 4 Online | But it came to pass that, when Sanballat heard that we were building the wall, he was wroth, and took great indignation, and mocked the Jews...
+description: "Nehemiah 4 (ASV): But it came to pass that, when Sanballat heard that we were building the wall, he was wroth, and took great indignation, and mocked the Jews..."
 weight: 4
 ---
 
