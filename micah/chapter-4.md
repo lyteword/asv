@@ -1,8 +1,7 @@
 ---
-title: "Micah 4 ASV | Read the Bible Online"
+title: "Micah 4"
 linkTitle: "4"
-description: >
-  Read Micah 4 Online | But in the latter days it shall come to pass, that the mountain of Jehovah’s house shall be established on the top of the mountains, and it shall be exalted above the hills; and peoples shall flow unto it...
+description: "Micah 4 (ASV): But in the latter days it shall come to pass, that the mountain of Jehovah’s house shall be established on the top of the mountains, and it shall be exalted above the hills; and peoples shall flow unto it..."
 weight: 4
 ---
 

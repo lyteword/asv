@@ -1,8 +1,7 @@
 ---
-title: "Micah 3 ASV | Read the Bible Online"
+title: "Micah 3"
 linkTitle: "3"
-description: >
-  Read Micah 3 Online | And I said, Hear, I pray you, ye heads of Jacob, and rulers of the house of Israel: is it not for you to know justice...
+description: "Micah 3 (ASV): And I said, Hear, I pray you, ye heads of Jacob, and rulers of the house of Israel: is it not for you to know justice..."
 weight: 3
 ---
 

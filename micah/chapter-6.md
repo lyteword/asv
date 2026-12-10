@@ -1,8 +1,7 @@
 ---
-title: "Micah 6 ASV | Read the Bible Online"
+title: "Micah 6"
 linkTitle: "6"
-description: >
-  Read Micah 6 Online | Hear ye now what Jehovah saith: Arise, contend thou before the mountains, and let the hills hear thy voice...
+description: "Micah 6 (ASV): Hear ye now what Jehovah saith: Arise, contend thou before the mountains, and let the hills hear thy voice..."
 weight: 6
 ---
 
