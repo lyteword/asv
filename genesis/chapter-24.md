@@ -1,8 +1,7 @@
 ---
-title: "Genesis 24 ASV | Read the Bible Online"
+title: "Genesis 24"
 linkTitle: "24"
-description: >
-  Read Genesis 24 Online | And Abraham was old, and well stricken in age: and Jehovah had blessed Abraham in all things...
+description: "Genesis 24 (ASV): And Abraham was old, and well stricken in age: and Jehovah had blessed Abraham in all things..."
 weight: 24
 ---
 

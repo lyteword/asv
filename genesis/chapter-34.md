@@ -1,8 +1,7 @@
 ---
-title: "Genesis 34 ASV | Read the Bible Online"
+title: "Genesis 34"
 linkTitle: "34"
-description: >
-  Read Genesis 34 Online | And Dinah the daughter of Leah, whom she bare unto Jacob, went out to see the daughters of the land...
+description: "Genesis 34 (ASV): And Dinah the daughter of Leah, whom she bare unto Jacob, went out to see the daughters of the land..."
 weight: 34
 ---
 
