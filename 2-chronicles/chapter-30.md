@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 30 ASV | Read the Bible Online"
+title: "2 Chronicles 30"
 linkTitle: "30"
-description: >
-  Read 2 Chronicles 30 Online | And Hezekiah sent to all Israel and Judah, and wrote letters also to Ephraim and Manasseh, that they should come to the house of Jehovah at Jerusalem, to keep the passover unto Jehovah, the God of Israel...
+description: "2 Chronicles 30 (ASV): And Hezekiah sent to all Israel and Judah, and wrote letters also to Ephraim and Manasseh, that they should come to the house of Jehovah at Jerusalem, to keep the passover unto Jehovah, the God of Israel..."
 weight: 30
 ---
 

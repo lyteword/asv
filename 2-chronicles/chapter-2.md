@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 2 ASV | Read the Bible Online"
+title: "2 Chronicles 2"
 linkTitle: "2"
-description: >
-  Read 2 Chronicles 2 Online | Now Solomon purposed to build a house for the name of Jehovah, and a house for his kingdom...
+description: "2 Chronicles 2 (ASV): Now Solomon purposed to build a house for the name of Jehovah, and a house for his kingdom..."
 weight: 2
 ---
 

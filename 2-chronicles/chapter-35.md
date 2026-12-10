@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 35 ASV | Read the Bible Online"
+title: "2 Chronicles 35"
 linkTitle: "35"
-description: >
-  Read 2 Chronicles 35 Online | And Josiah kept a passover unto Jehovah in Jerusalem: and they killed the passover on the fourteenth day of the first month...
+description: "2 Chronicles 35 (ASV): And Josiah kept a passover unto Jehovah in Jerusalem: and they killed the passover on the fourteenth day of the first month..."
 weight: 35
 ---
 
