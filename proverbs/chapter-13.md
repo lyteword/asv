@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 13 ASV | Read the Bible Online"
+title: "Proverbs 13"
 linkTitle: "13"
-description: >
-  Read Proverbs 13 Online | A wise son heareth his father’s instruction; But a scoffer heareth not rebuke...
+description: "Proverbs 13 (ASV): A wise son heareth his father’s instruction; But a scoffer heareth not rebuke..."
 weight: 13
 ---
 

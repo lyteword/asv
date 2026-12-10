@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 18 ASV | Read the Bible Online"
+title: "Proverbs 18"
 linkTitle: "18"
-description: >
-  Read Proverbs 18 Online | He that separateth himself seeketh his own desire, And rageth against all sound wisdom...
+description: "Proverbs 18 (ASV): He that separateth himself seeketh his own desire, And rageth against all sound wisdom..."
 weight: 18
 ---
 

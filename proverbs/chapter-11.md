@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 11 ASV | Read the Bible Online"
+title: "Proverbs 11"
 linkTitle: "11"
-description: >
-  Read Proverbs 11 Online | A false balance is an abomination to Jehovah; But a just weight is his delight...
+description: "Proverbs 11 (ASV): A false balance is an abomination to Jehovah; But a just weight is his delight..."
 weight: 11
 ---
 

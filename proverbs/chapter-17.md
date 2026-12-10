@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 17 ASV | Read the Bible Online"
+title: "Proverbs 17"
 linkTitle: "17"
-description: >
-  Read Proverbs 17 Online | Better is a dry morsel, and quietness therewith, Than a house full of feasting with strife...
+description: "Proverbs 17 (ASV): Better is a dry morsel, and quietness therewith, Than a house full of feasting with strife..."
 weight: 17
 ---
 

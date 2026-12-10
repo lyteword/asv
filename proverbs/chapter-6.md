@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 6 ASV | Read the Bible Online"
+title: "Proverbs 6"
 linkTitle: "6"
-description: >
-  Read Proverbs 6 Online | My son, if thou art become surety for thy neighbor, If thou hast stricken thy hands for a stranger...
+description: "Proverbs 6 (ASV): My son, if thou art become surety for thy neighbor, If thou hast stricken thy hands for a stranger..."
 weight: 6
 ---
 

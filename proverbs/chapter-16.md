@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 16 ASV | Read the Bible Online"
+title: "Proverbs 16"
 linkTitle: "16"
-description: >
-  Read Proverbs 16 Online | The plans of the heart belong to man; But the answer of the tongue is from Jehovah...
+description: "Proverbs 16 (ASV): The plans of the heart belong to man; But the answer of the tongue is from Jehovah..."
 weight: 16
 ---
 
