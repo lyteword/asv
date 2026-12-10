@@ -1,8 +1,7 @@
 ---
-title: "Jonah 2 ASV | Read the Bible Online"
+title: "Jonah 2"
 linkTitle: "2"
-description: >
-  Read Jonah 2 Online | Then Jonah prayed unto Jehovah his God out of the fish’s belly...
+description: "Jonah 2 (ASV): Then Jonah prayed unto Jehovah his God out of the fish’s belly..."
 weight: 2
 ---
 
