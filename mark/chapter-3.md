@@ -1,8 +1,7 @@
 ---
-title: "Mark 3 ASV | Read the Bible Online"
+title: "Mark 3"
 linkTitle: "3"
-description: >
-  Read Mark 3 Online | And he entered again into the synagogue; and there was a man there who had his hand withered...
+description: "Mark 3 (ASV): And he entered again into the synagogue; and there was a man there who had his hand withered..."
 weight: 3
 ---
 

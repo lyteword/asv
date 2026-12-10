@@ -1,8 +1,7 @@
 ---
-title: "Mark 14 ASV | Read the Bible Online"
+title: "Mark 14"
 linkTitle: "14"
-description: >
-  Read Mark 14 Online | Now after two days was the feast of the passover and the unleavened bread: and the chief priests and the scribes sought how they might take him with subtlety, and kill him...
+description: "Mark 14 (ASV): Now after two days was the feast of the passover and the unleavened bread: and the chief priests and the scribes sought how they might take him with subtlety, and kill him..."
 weight: 14
 ---
 

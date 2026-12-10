@@ -1,8 +1,7 @@
 ---
-title: "Mark 9 ASV | Read the Bible Online"
+title: "Mark 9"
 linkTitle: "9"
-description: >
-  Read Mark 9 Online | And he said unto them, Verily I say unto you, There are some here of them that stand by, who shall in no wise taste of death, till they see the kingdom of God come with power...
+description: "Mark 9 (ASV): And he said unto them, Verily I say unto you, There are some here of them that stand by, who shall in no wise taste of death, till they see the kingdom of God come with power..."
 weight: 9
 ---
 
