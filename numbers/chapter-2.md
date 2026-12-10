@@ -1,8 +1,7 @@
 ---
-title: "Numbers 2 ASV | Read the Bible Online"
+title: "Numbers 2"
 linkTitle: "2"
-description: >
-  Read Numbers 2 Online | And Jehovah spake unto Moses and unto Aaron, saying...
+description: "Numbers 2 (ASV): And Jehovah spake unto Moses and unto Aaron, saying..."
 weight: 2
 ---
 

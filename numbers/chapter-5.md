@@ -1,8 +1,7 @@
 ---
-title: "Numbers 5 ASV | Read the Bible Online"
+title: "Numbers 5"
 linkTitle: "5"
-description: >
-  Read Numbers 5 Online | And Jehovah spake unto Moses, saying...
+description: "Numbers 5 (ASV): And Jehovah spake unto Moses, saying..."
 weight: 5
 ---
 

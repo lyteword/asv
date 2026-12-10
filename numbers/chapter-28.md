@@ -1,8 +1,7 @@
 ---
-title: "Numbers 28 ASV | Read the Bible Online"
+title: "Numbers 28"
 linkTitle: "28"
-description: >
-  Read Numbers 28 Online | And Jehovah spake unto Moses, saying...
+description: "Numbers 28 (ASV): And Jehovah spake unto Moses, saying..."
 weight: 28
 ---
 

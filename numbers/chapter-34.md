@@ -1,8 +1,7 @@
 ---
-title: "Numbers 34 ASV | Read the Bible Online"
+title: "Numbers 34"
 linkTitle: "34"
-description: >
-  Read Numbers 34 Online | And Jehovah spake unto Moses, saying...
+description: "Numbers 34 (ASV): And Jehovah spake unto Moses, saying..."
 weight: 34
 ---
 

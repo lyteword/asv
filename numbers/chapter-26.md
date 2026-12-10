@@ -1,8 +1,7 @@
 ---
-title: "Numbers 26 ASV | Read the Bible Online"
+title: "Numbers 26"
 linkTitle: "26"
-description: >
-  Read Numbers 26 Online | And it came to pass after the plague, that Jehovah spake unto Moses and unto Eleazar the son of Aaron the priest, saying...
+description: "Numbers 26 (ASV): And it came to pass after the plague, that Jehovah spake unto Moses and unto Eleazar the son of Aaron the priest, saying..."
 weight: 26
 ---
 

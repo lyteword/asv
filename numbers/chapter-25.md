@@ -1,8 +1,7 @@
 ---
-title: "Numbers 25 ASV | Read the Bible Online"
+title: "Numbers 25"
 linkTitle: "25"
-description: >
-  Read Numbers 25 Online | And Israel abode in Shittim; and the people began to play the harlot with the daughters of Moab...
+description: "Numbers 25 (ASV): And Israel abode in Shittim; and the people began to play the harlot with the daughters of Moab..."
 weight: 25
 ---
 
