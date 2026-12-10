@@ -1,8 +1,7 @@
 ---
-title: "Exodus 23 ASV | Read the Bible Online"
+title: "Exodus 23"
 linkTitle: "23"
-description: >
-  Read Exodus 23 Online | Thou shalt not take up a false report: put not thy hand with the wicked to be an unrighteous witness...
+description: "Exodus 23 (ASV): Thou shalt not take up a false report: put not thy hand with the wicked to be an unrighteous witness..."
 weight: 23
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Exodus 21 ASV | Read the Bible Online"
+title: "Exodus 21"
 linkTitle: "21"
-description: >
-  Read Exodus 21 Online | Now these are the ordinances which thou shalt set before them...
+description: "Exodus 21 (ASV): Now these are the ordinances which thou shalt set before them..."
 weight: 21
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Exodus 8 ASV | Read the Bible Online"
+title: "Exodus 8"
 linkTitle: "8"
-description: >
-  Read Exodus 8 Online | And Jehovah spake unto Moses, Go in unto Pharaoh, and say unto him, Thus saith Jehovah, Let my people go, that they may serve me...
+description: "Exodus 8 (ASV): And Jehovah spake unto Moses, Go in unto Pharaoh, and say unto him, Thus saith Jehovah, Let my people go, that they may serve me..."
 weight: 8
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Exodus 40 ASV | Read the Bible Online"
+title: "Exodus 40"
 linkTitle: "40"
-description: >
-  Read Exodus 40 Online | And Jehovah spake unto Moses, saying...
+description: "Exodus 40 (ASV): And Jehovah spake unto Moses, saying..."
 weight: 40
 ---
 

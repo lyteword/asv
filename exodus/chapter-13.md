@@ -1,8 +1,7 @@
 ---
-title: "Exodus 13 ASV | Read the Bible Online"
+title: "Exodus 13"
 linkTitle: "13"
-description: >
-  Read Exodus 13 Online | And Jehovah spake unto Moses, saying...
+description: "Exodus 13 (ASV): And Jehovah spake unto Moses, saying..."
 weight: 13
 ---
 

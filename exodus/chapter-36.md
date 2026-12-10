@@ -1,8 +1,7 @@
 ---
-title: "Exodus 36 ASV | Read the Bible Online"
+title: "Exodus 36"
 linkTitle: "36"
-description: >
-  Read Exodus 36 Online | And Bezalel and Oholiab shall work, and every wise-hearted man, in whom Jehovah hath put wisdom and understanding to know how to work all the work for the service of the sanctuary, according to all that Jehovah hath commanded...
+description: "Exodus 36 (ASV): And Bezalel and Oholiab shall work, and every wise-hearted man, in whom Jehovah hath put wisdom and understanding to know how to work all the work for the service of the sanctuary, according to all that Jehovah hath commanded..."
 weight: 36
 ---
 

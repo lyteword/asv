@@ -1,8 +1,7 @@
 ---
-title: "Exodus 19 ASV | Read the Bible Online"
+title: "Exodus 19"
 linkTitle: "19"
-description: >
-  Read Exodus 19 Online | In the third month after the children of Israel were gone forth out of the land of Egypt, the same day came they into the wilderness of Sinai...
+description: "Exodus 19 (ASV): In the third month after the children of Israel were gone forth out of the land of Egypt, the same day came they into the wilderness of Sinai..."
 weight: 19
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Exodus 4 ASV | Read the Bible Online"
+title: "Exodus 4"
 linkTitle: "4"
-description: >
-  Read Exodus 4 Online | And Moses answered and said, But, behold, they will not believe me, nor hearken unto my voice; for they will say, Jehovah hath not appeared unto thee...
+description: "Exodus 4 (ASV): And Moses answered and said, But, behold, they will not believe me, nor hearken unto my voice; for they will say, Jehovah hath not appeared unto thee..."
 weight: 4
 ---
 
