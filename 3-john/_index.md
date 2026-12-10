@@ -1,14 +1,8 @@
 ---
-title: "3 John ASV | Read the Bible Online"
+title: "3 John"
 linkTitle: "3 John"
+description: "Read 3 John in the American Standard Version (ASV)."
+group: "New Testament"
 weight: 64
-description: >
-  Read 3 John from the American Standard Version (ASV) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# 3 John
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< /cards >}}
