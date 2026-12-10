@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 2 ASV | Read the Bible Online"
+title: "2 Kings 2"
 linkTitle: "2"
-description: >
-  Read 2 Kings 2 Online | And it came to pass, when Jehovah would take up Elijah by a whirlwind into heaven, that Elijah went with Elisha from Gilgal...
+description: "2 Kings 2 (ASV): And it came to pass, when Jehovah would take up Elijah by a whirlwind into heaven, that Elijah went with Elisha from Gilgal..."
 weight: 2
 ---
 
