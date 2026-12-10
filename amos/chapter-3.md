@@ -1,8 +1,7 @@
 ---
-title: "Amos 3 ASV | Read the Bible Online"
+title: "Amos 3"
 linkTitle: "3"
-description: >
-  Read Amos 3 Online | Hear this word that Jehovah hath spoken against you, O children of Israel, against the whole family which I brought up out of the land of Egypt, saying...
+description: "Amos 3 (ASV): Hear this word that Jehovah hath spoken against you, O children of Israel, against the whole family which I brought up out of the land of Egypt, saying..."
 weight: 3
 ---
 
