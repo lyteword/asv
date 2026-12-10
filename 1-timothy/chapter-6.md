@@ -1,8 +1,7 @@
 ---
-title: "1 Timothy 6 ASV | Read the Bible Online"
+title: "1 Timothy 6"
 linkTitle: "6"
-description: >
-  Read 1 Timothy 6 Online | Let as many as are servants under the yoke count their own masters worthy of all honor, that the name of God and the doctrine be not blasphemed...
+description: "1 Timothy 6 (ASV): Let as many as are servants under the yoke count their own masters worthy of all honor, that the name of God and the doctrine be not blasphemed..."
 weight: 6
 ---
 
