@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 6 ASV | Read the Bible Online"
+title: "Song of Solomon 6"
 linkTitle: "6"
-description: >
-  Read Song Of Solomon 6 Online | Whither is thy beloved gone, O thou fairest among women? Whither hath thy beloved turned him, That we may seek him with thee...
+description: "Song of Solomon 6 (ASV): Whither is thy beloved gone, O thou fairest among women? Whither hath thy beloved turned him, That we may seek him with thee..."
 weight: 6
 ---
 

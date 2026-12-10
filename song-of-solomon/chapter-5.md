@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 5 ASV | Read the Bible Online"
+title: "Song of Solomon 5"
 linkTitle: "5"
-description: >
-  Read Song Of Solomon 5 Online | I am come into my garden, my sister, my bride: I have gathered my myrrh with my spice; I have eaten my honeycomb with my honey; I have drunk my wine with my milk. Eat, O friends; Drink, yea, drink abundantly, O beloved...
+description: "Song of Solomon 5 (ASV): I am come into my garden, my sister, my bride: I have gathered my myrrh with my spice; I have eaten my honeycomb with my honey; I have drunk my wine with my milk. Eat, O friends; Drink, yea, drink abundantly, O beloved..."
 weight: 5
 ---
 
