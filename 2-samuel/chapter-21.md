@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 21 ASV | Read the Bible Online"
+title: "2 Samuel 21"
 linkTitle: "21"
-description: >
-  Read 2 Samuel 21 Online | And there was a famine in the days of David three years, year after year; and David sought the face of Jehovah. And Jehovah said, It is for Saul, and for his bloody house, because he put to death the Gibeonites...
+description: "2 Samuel 21 (ASV): And there was a famine in the days of David three years, year after year; and David sought the face of Jehovah. And Jehovah said, It is for Saul, and for his bloody house, because he put to death the Gibeonites..."
 weight: 21
 ---
 

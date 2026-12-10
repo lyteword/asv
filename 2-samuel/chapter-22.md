@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 22 ASV | Read the Bible Online"
+title: "2 Samuel 22"
 linkTitle: "22"
-description: >
-  Read 2 Samuel 22 Online | And David spake unto Jehovah the words of this song in the day that Jehovah delivered him out of the hand of all his enemies, and out of the hand of Saul...
+description: "2 Samuel 22 (ASV): And David spake unto Jehovah the words of this song in the day that Jehovah delivered him out of the hand of all his enemies, and out of the hand of Saul..."
 weight: 22
 ---
 
