@@ -1,8 +1,7 @@
 ---
-title: "Matthew 14 ASV | Read the Bible Online"
+title: "Matthew 14"
 linkTitle: "14"
-description: >
-  Read Matthew 14 Online | At that season Herod the tetrarch heard the report concerning Jesus...
+description: "Matthew 14 (ASV): At that season Herod the tetrarch heard the report concerning Jesus..."
 weight: 14
 ---
 

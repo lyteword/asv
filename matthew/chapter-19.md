@@ -1,8 +1,7 @@
 ---
-title: "Matthew 19 ASV | Read the Bible Online"
+title: "Matthew 19"
 linkTitle: "19"
-description: >
-  Read Matthew 19 Online | And it came to pass when Jesus had finished these words, he departed from Galilee, and came into the borders of Judæa beyond the Jordan...
+description: "Matthew 19 (ASV): And it came to pass when Jesus had finished these words, he departed from Galilee, and came into the borders of Judæa beyond the Jordan..."
 weight: 19
 ---
 
