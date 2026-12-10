@@ -1,8 +1,7 @@
 ---
-title: "Acts 10 ASV | Read the Bible Online"
+title: "Acts 10"
 linkTitle: "10"
-description: >
-  Read Acts 10 Online | Now there was a certain man in Cæsarea, Cornelius by name, a centurion of the band called the Italian band...
+description: "Acts 10 (ASV): Now there was a certain man in Cæsarea, Cornelius by name, a centurion of the band called the Italian band..."
 weight: 10
 ---
 

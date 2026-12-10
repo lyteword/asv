@@ -1,8 +1,7 @@
 ---
-title: "Acts 15 ASV | Read the Bible Online"
+title: "Acts 15"
 linkTitle: "15"
-description: >
-  Read Acts 15 Online | And certain men came down from Judæa and taught the brethren, saying, Except ye be circumcised after the custom of Moses, ye cannot be saved...
+description: "Acts 15 (ASV): And certain men came down from Judæa and taught the brethren, saying, Except ye be circumcised after the custom of Moses, ye cannot be saved..."
 weight: 15
 ---
 
