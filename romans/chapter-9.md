@@ -1,8 +1,7 @@
 ---
-title: "Romans 9 ASV | Read the Bible Online"
+title: "Romans 9"
 linkTitle: "9"
-description: >
-  Read Romans 9 Online | I say the truth in Christ, I lie not, my conscience bearing witness with me in the Holy Spirit...
+description: "Romans 9 (ASV): I say the truth in Christ, I lie not, my conscience bearing witness with me in the Holy Spirit..."
 weight: 9
 ---
 

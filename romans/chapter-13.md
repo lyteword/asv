@@ -1,8 +1,7 @@
 ---
-title: "Romans 13 ASV | Read the Bible Online"
+title: "Romans 13"
 linkTitle: "13"
-description: >
-  Read Romans 13 Online | Let every soul be in subjection to the higher powers: for there is no power but of God; and the powers that be are ordained of God...
+description: "Romans 13 (ASV): Let every soul be in subjection to the higher powers: for there is no power but of God; and the powers that be are ordained of God..."
 weight: 13
 ---
 

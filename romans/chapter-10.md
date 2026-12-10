@@ -1,8 +1,7 @@
 ---
-title: "Romans 10 ASV | Read the Bible Online"
+title: "Romans 10"
 linkTitle: "10"
-description: >
-  Read Romans 10 Online | Brethren, my heart’s desire and my supplication to God is for them, that they may be saved...
+description: "Romans 10 (ASV): Brethren, my heart’s desire and my supplication to God is for them, that they may be saved..."
 weight: 10
 ---
 
