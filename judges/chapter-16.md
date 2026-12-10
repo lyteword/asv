@@ -1,8 +1,7 @@
 ---
-title: "Judges 16 ASV | Read the Bible Online"
+title: "Judges 16"
 linkTitle: "16"
-description: >
-  Read Judges 16 Online | And Samson went to Gaza, and saw there a harlot, and went in unto her...
+description: "Judges 16 (ASV): And Samson went to Gaza, and saw there a harlot, and went in unto her..."
 weight: 16
 ---
 

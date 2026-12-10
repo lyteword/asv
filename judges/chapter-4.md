@@ -1,8 +1,7 @@
 ---
-title: "Judges 4 ASV | Read the Bible Online"
+title: "Judges 4"
 linkTitle: "4"
-description: >
-  Read Judges 4 Online | And the children of Israel again did that which was evil in the sight of Jehovah, when Ehud was dead...
+description: "Judges 4 (ASV): And the children of Israel again did that which was evil in the sight of Jehovah, when Ehud was dead..."
 weight: 4
 ---
 

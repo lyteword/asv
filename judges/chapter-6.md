@@ -1,8 +1,7 @@
 ---
-title: "Judges 6 ASV | Read the Bible Online"
+title: "Judges 6"
 linkTitle: "6"
-description: >
-  Read Judges 6 Online | And the children of Israel did that which was evil in the sight of Jehovah: and Jehovah delivered them into the hand of Midian seven years...
+description: "Judges 6 (ASV): And the children of Israel did that which was evil in the sight of Jehovah: and Jehovah delivered them into the hand of Midian seven years..."
 weight: 6
 ---
 
