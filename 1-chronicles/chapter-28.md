@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 28 ASV | Read the Bible Online"
+title: "1 Chronicles 28"
 linkTitle: "28"
-description: >
-  Read 1 Chronicles 28 Online | And David assembled all the princes of Israel, the princes of the tribes, and the captains of the companies that served the king by course, and the captains of thousands, and the captains of hundreds, and the rulers over all the substance and possessions of the king and of his sons, with the officers, and the mighty men, even all the mighty men of valor, unto Jerusalem...
+description: "1 Chronicles 28 (ASV): And David assembled all the princes of Israel, the princes of the tribes, and the captains of the companies that served the king by course, and the captains of thousands, and the captains of hundreds, and the rulers over all the substance and possessions of the king and of his sons, with the officers, and the mighty men, even all the mighty men of valor, unto Jerusalem..."
 weight: 28
 ---
 

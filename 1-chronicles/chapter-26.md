@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 26 ASV | Read the Bible Online"
+title: "1 Chronicles 26"
 linkTitle: "26"
-description: >
-  Read 1 Chronicles 26 Online | For the courses of the doorkeepers: of the Korahites, Meshelemiah the son of Kore, of the sons of Asaph...
+description: "1 Chronicles 26 (ASV): For the courses of the doorkeepers: of the Korahites, Meshelemiah the son of Kore, of the sons of Asaph..."
 weight: 26
 ---
 
