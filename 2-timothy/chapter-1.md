@@ -1,8 +1,7 @@
 ---
-title: "2 Timothy 1 ASV | Read the Bible Online"
+title: "2 Timothy 1"
 linkTitle: "1"
-description: >
-  Read 2 Timothy 1 Online | Paul, an apostle of Christ Jesus through the will of God, according to the promise of the life which is in Christ Jesus...
+description: "2 Timothy 1 (ASV): Paul, an apostle of Christ Jesus through the will of God, according to the promise of the life which is in Christ Jesus..."
 weight: 1
 ---
 
