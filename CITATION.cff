@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this digital edition, please cite both the repository and the underlying historical work using these metadata."
+type: dataset
+title: "The Holy Bible: American Standard Version (Digital Edition)"
+authors:
+  - name: "LyteWord"
+date-released: "2026-12-21"
+repository-code: "https://github.com/lyteword/asv"
+url: "https://github.com/lyteword/asv"
+license: CC0-1.0
+keywords:
+  - bible
+  - scripture
+  - american-standard-version
+  - asv
+  - markdown
+  - public-domain
+references:
+  - type: book
+    title: "The Holy Bible, Containing the Old and New Testaments, Translated out of the Original Tongues: Being the Version Set Forth A.D. 1611, Compared with the Most Ancient Authorities and Revised A.D. 1881-1885; Newly Edited by the American Revision Committee, A.D. 1901"
+    authors:
+      - name: "American Revision Committee"
+    year: 1901
+    publisher:
+      name: "Thomas Nelson & Sons"
+      city: "New York"
+    notes: "Standard Edition (1901), published in New York by Thomas Nelson & Sons."
+  - type: data
+    title: "American Standard Version (1901) (eng-asv)"
+    authors:
+      - name: "American Revision Committee"
+    publisher:
+      name: "eBible.org"
+    url: "https://ebible.org/details.php?id=eng-asv"
+    notes: "Derived from eBible.org USFM, VPL/SQL, and plain-text distributions."
